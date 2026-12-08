@@ -5,6 +5,6 @@ import { routing } from "./i18n/routing";
 export default createMiddleware(routing);
 
 export const config = {
-  // everything except api, Next internals and files with an extension
-  matcher: "/((?!api|trpc|_next|_vercel|.*\\..*).*)",
+  // everything except api, the CMS admin, Next internals and files with an extension
+  matcher: "/((?!api|admin|trpc|_next|_vercel|.*\\..*).*)",
 };
