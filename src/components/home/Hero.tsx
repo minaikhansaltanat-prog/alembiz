@@ -1,6 +1,7 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { LinkButton } from "@/components/ui/LinkButton";
-import { Placeholder } from "@/components/ui/Placeholder";
+import { Counter } from "@/components/ui/Counter";
+import { homeStats } from "@/data/stats";
 import { d } from "@/lib/css";
 import { Globe } from "./Globe";
 
@@ -8,6 +9,7 @@ const counters = ["participants", "countries", "projects", "events"] as const;
 
 export async function Hero() {
   const t = await getTranslations("home.hero");
+  const locale = await getLocale();
   return (
     <section className="hero band-navy on-dark grain" aria-labelledby="hero-title">
       <div className="shell hero__grid">
@@ -44,8 +46,11 @@ export async function Hero() {
           {counters.map((k, i) => (
             <div key={k} className="stat-slot rise" style={d(420 + i * 70)}>
               <dt className="text-sm text-muted">{t(`counters.${k}`)}</dt>
-              <dd className="mt-2">
-                <Placeholder what={t(`counters.${k}`)} />
+              <dd className="mt-2 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                <span className="stat-num font-heading">
+                  <Counter value={homeStats[k]} lang={locale} />
+                </span>
+                <span className="stat-temp">{t("temp")}</span>
               </dd>
             </div>
           ))}

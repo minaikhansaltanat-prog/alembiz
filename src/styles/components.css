@@ -771,6 +771,26 @@
     padding-block: 16px 4px;
     border-top: 1px solid var(--c-rule-strong);
   }
+  .stat-num {
+    font-weight: 700;
+    font-size: clamp(2rem, 4.2vw, 3rem);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  /* "Temporary" marker next to a placeholder figure: visible, quiet, never styled as a confirmed number. */
+  .stat-temp {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.1rem 0.55rem;
+    border: 1px dashed var(--c-gold-ink);
+    border-radius: 999px;
+    color: var(--c-gold-ink);
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
 
   /* ---------- Problem / solution ---------- */
   .gap-card {

@@ -31,6 +31,8 @@ export async function Header() {
         lang: lang("label"),
         langChoose: lang("choose"),
         theme: theme("toggle"),
+        motionOff: common("motionOff"),
+        motionOn: common("motionOn"),
         goTo: t("goTo"),
       }}
     />

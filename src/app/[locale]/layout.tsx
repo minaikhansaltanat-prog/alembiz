@@ -42,7 +42,7 @@ export const viewport: Viewport = {
 };
 
 // Runs before paint: stored choice first, then the system preference. Prevents a light flash in dark mode.
-const themeScript = `(function(){try{var s=localStorage.getItem('alembiz-theme');var d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}})()`;
+const themeScript = `(function(){try{var s=localStorage.getItem('alembiz-theme');var d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}try{if(localStorage.getItem('alembiz-motion')==='off')document.documentElement.dataset.motion='off'}catch(e){}})()`;
 
 export default async function RootLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;

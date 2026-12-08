@@ -7,7 +7,7 @@ import { flagshipIcons, groupIcons, ProjectCard } from "@/components/projects/Pr
 import { StatusDisclaimer } from "@/components/ui/StatusDisclaimer";
 import { projectGroups, projectHref, projects } from "@/data/projects";
 import { routing } from "@/i18n/routing";
-import { d } from "@/lib/css";
+import { d, rd } from "@/lib/css";
 import { alternates } from "@/lib/seo";
 import { loose } from "@/lib/t";
 
@@ -77,8 +77,8 @@ export default async function ProjectsPage({ params }: { params: Params }) {
                 </p>
               ) : null}
               <ul className="mt-8 grid list-none gap-5 p-0 md:grid-cols-2 lg:grid-cols-3">
-                {list.map((p) => (
-                  <li key={p.key}>
+                {list.map((p, i) => (
+                  <li key={p.key} data-reveal style={rd((i % 3) * 80)}>
                     <ProjectCard
                       href={projectHref(p)}
                       name={tt(`items.${p.key}.name`)}

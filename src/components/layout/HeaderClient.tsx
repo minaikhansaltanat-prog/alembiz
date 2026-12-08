@@ -6,6 +6,7 @@ import { useLocale } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { htmlLang, localeNames, locales } from "@/i18n/routing";
 import { Logo } from "@/components/ui/Logo";
+import { MotionToggle } from "@/components/ui/MotionToggle";
 
 // todo: hint text when the label still waits for the client to confirm it.
 export type NavItem = { key: string; href: string; label: string; links: { href: string; label: string; todo?: string }[] };
@@ -19,6 +20,8 @@ export type HeaderLabels = {
   lang: string;
   langChoose: string;
   theme: string;
+  motionOff: string;
+  motionOn: string;
   goTo: string;
 };
 
@@ -289,6 +292,8 @@ export function HeaderClient({ items, labels }: { items: NavItem[]; labels: Head
               <Sun aria-hidden size={18} className="theme-icon-light" />
               <Moon aria-hidden size={18} className="theme-icon-dark" />
             </button>
+
+            <MotionToggle turnOff={labels.motionOff} turnOn={labels.motionOn} />
 
             <Link href="/membership/apply" className={`btn btn-gold btn-sm ms-2 hidden${compact ? "" : " min-[1280px]:inline-flex"}`} onClick={closeAll}>
               {labels.join}

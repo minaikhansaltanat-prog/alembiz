@@ -15,7 +15,9 @@
       "pilot": "Pilot",
       "active": "Active"
     },
-    "todoConfirm": "To be confirmed by the club"
+    "todoConfirm": "To be confirmed by the club",
+    "motionOff": "Turn off animation",
+    "motionOn": "Turn on animation"
   },
   "disclaimer": {
     "label": "Legal status",
@@ -141,8 +143,9 @@
         "projects": "projects",
         "events": "events"
       },
-      "countersNote": "Only confirmed figures from the club CRM are shown.",
-      "globeLabel": "Rotating globe. Kazakhstan is highlighted in gold."
+      "countersNote": "Figures are temporary and will be replaced by confirmed data from the club CRM.",
+      "globeLabel": "Rotating globe. Kazakhstan is highlighted in gold.",
+      "temp": "temporary"
     },
     "cta": {
       "eyebrow": "Join us",
@@ -1986,6 +1989,19 @@
         ],
         "primaryCta": "Join the Alliance"
       }
+    },
+    "groupPage": {
+      "leads": {
+        "business": "Infrastructure for business cooperation: the ALEMBIZ_BRICS+ office, an international roundtable, entrepreneur networks and financial resilience tools.",
+        "cities": "Projects for cities and territories: a city cooperation network, an expo city, a symbol of diplomacy and industries that grow regions.",
+        "education": "Education, artificial intelligence and science: a university, academies for children and adults, and AI courses.",
+        "culture": "Culture, media and film: a media alliance, film projects, cultural heritage and the living history of Kazakhstan.",
+        "health": "Health and social programmes: a boarding house, reproductive health, recovery medicine, support for mothers and the Erkin El foundation.",
+        "agro": "Agro and resources: the amaranth project as a new growth point for agriculture.",
+        "international": "International initiatives: a union of chambers, the World Trade Chamber, the ARS chamber and the Great Silk Road 2.0."
+      },
+      "back": "All projects",
+      "others": "Other directions"
     }
   },
   "eventsPage": {
