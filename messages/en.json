@@ -1,0 +1,546 @@
+{
+  "meta": {
+    "complete": false,
+    "title": "ALEMBIZ — an international club where ideas meet capital",
+    "description": "ALEMBIZ international club: a Kazakhstan business platform for cooperation with BRICS+ countries and the Global South. Projects, member directory, membership.",
+    "ogLocale": "en_US"
+  },
+  "common": {
+    "skip": "Skip to content",
+    "join": "Join the club",
+    "learnMore": "Learn more",
+    "status": {
+      "concept": "Concept",
+      "preparation": "In preparation",
+      "pilot": "Pilot",
+      "active": "Active"
+    },
+    "todoConfirm": "To be confirmed by the club"
+  },
+  "disclaimer": {
+    "label": "Legal status",
+    "text": "ALEMBIZ is an independent international initiative. It is not an official body of BRICS, the SCO, the UN or any government institution."
+  },
+  "notices": {
+    "translationPending": "This page is still being translated. Untranslated text is shown in Russian.",
+    "dismiss": "Dismiss message"
+  },
+  "lang": {
+    "label": "Language",
+    "choose": "Choose language"
+  },
+  "theme": {
+    "toggle": "Switch between light and dark theme"
+  },
+  "nav": {
+    "primary": "Main navigation",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "home": "ALEMBIZ — home",
+    "items": {
+      "about": {
+        "label": "About the club",
+        "links": {
+          "mission": "Mission and the formula “Human + Meaning + System”",
+          "clusters": "5 clusters × 38 directions",
+          "how": "How ALEMBIZ works",
+          "charter": "Charter of the Architects of the Future",
+          "team": "Leadership and structure",
+          "president": "Club president",
+          "symbols": "Symbols and awards",
+          "docs": "Documents and legal information"
+        }
+      },
+      "brics": {
+        "label": "BRICS and ALEMBIZ",
+        "links": {
+          "what": "What is BRICS",
+          "countries": "BRICS countries: participants and partners",
+          "history": "History 2001–2026",
+          "bank": "New Development Bank",
+          "kazakhstan": "Kazakhstan and BRICS",
+          "business": "What it means for business",
+          "alembiz": "ALEMBIZ and the BRICS+ agenda",
+          "video": "Videos and official sources"
+        }
+      },
+      "projects": {
+        "label": "Projects",
+        "links": {
+          "business": "Business infrastructure",
+          "cities": "Cities and territories",
+          "education": "Education, AI and science",
+          "culture": "Culture, media and film",
+          "health": "Health and social programs",
+          "agro": "Agro and resources",
+          "international": "International initiatives"
+        }
+      },
+      "members": {
+        "label": "Members",
+        "links": {
+          "clusters": "By cluster and direction",
+          "regions": "By region of Kazakhstan",
+          "countries": "By country",
+          "communities": "By community"
+        }
+      },
+      "events": {
+        "label": "Events",
+        "links": {
+          "inauguration": "ALEMBIZ Inauguration",
+          "roundtable": "International round table",
+          "calendar": "Calendar"
+        }
+      },
+      "media": {
+        "label": "Media",
+        "links": {
+          "news": "News",
+          "video": "Video",
+          "photo": "Photo",
+          "presskit": "Press kit",
+          "accreditation": "Media accreditation"
+        }
+      },
+      "membership": {
+        "label": "Membership",
+        "links": {
+          "why": "Why join",
+          "levels": "Membership levels",
+          "how": "How to join",
+          "faq": "FAQ",
+          "apply": "Application form"
+        }
+      }
+    },
+    "goTo": "Go to section"
+  },
+  "comingSoon": {
+    "eyebrow": "Section in preparation",
+    "title": "This page will appear in the next stage",
+    "text": "We are building the portal in order: the home page first, then BRICS and ALEMBIZ, the president, membership and the member directory.",
+    "back": "Back to home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The address may have changed or the page is not published yet.",
+    "back": "Home"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "International club · Almaty",
+      "title": "ALEMBIZ — an international club where ideas meet capital",
+      "subtitle": "A Kazakhstan business platform for cooperation with BRICS+ countries and the Global South",
+      "primary": "Become a member",
+      "secondary": "Learn about BRICS+",
+      "countersLabel": "The club in numbers",
+      "counters": {
+        "participants": "members",
+        "countries": "countries",
+        "projects": "projects",
+        "events": "events"
+      },
+      "countersNote": "Only confirmed figures from the club CRM are shown.",
+      "globeLabel": "Rotating globe. Kazakhstan is highlighted in gold."
+    },
+    "cta": {
+      "eyebrow": "Join us",
+      "title": "The world is us. Become part of ALEMBIZ",
+      "lead": "Leave a request: a club manager will contact you on WhatsApp or by phone and help you choose a format of participation."
+    },
+    "brics": {
+      "eyebrow": "BRICS in 60 seconds",
+      "title": "BRICS+ and Kazakhstan: a map of new opportunities",
+      "lead": "BRICS is a union of states. ALEMBIZ is not part of it and does not represent it: we help business understand what opportunities this cooperation opens.",
+      "mapLabel": "World map: BRICS full participants, partner countries and Kazakhstan",
+      "legend": {
+        "member": "Full participants",
+        "invited": "Invited country*",
+        "partner": "Partner countries",
+        "kazakhstan": "Kazakhstan, a partner country since 01.01.2025"
+      },
+      "listMembers": "Full participants",
+      "listInvited": "Invited country*",
+      "listPartners": "Partner countries",
+      "countries": {
+        "112": "Belarus",
+        "156": "China",
+        "192": "Cuba",
+        "231": "Ethiopia",
+        "356": "India",
+        "360": "Indonesia",
+        "364": "Iran",
+        "398": "Kazakhstan",
+        "458": "Malaysia",
+        "566": "Nigeria",
+        "643": "Russia",
+        "682": "Saudi Arabia",
+        "704": "Vietnam",
+        "710": "South Africa",
+        "764": "Thailand",
+        "784": "UAE",
+        "800": "Uganda",
+        "818": "Egypt",
+        "860": "Uzbekistan",
+        "076": "Brazil",
+        "068": "Bolivia"
+      },
+      "facts": {
+        "one": {
+          "title": "Not a state and not a currency bloc",
+          "text": "Decisions are taken by consensus; every country keeps its sovereignty."
+        },
+        "two": {
+          "title": "2026: India chairs",
+          "text": "The 18th summit, New Delhi. Theme: Building for Resilience, Innovation, Cooperation and Sustainability."
+        },
+        "three": {
+          "title": "Kazakhstan is a partner country",
+          "text": "Partner-country status has applied since 1 January 2025."
+        }
+      },
+      "footnote": "* Saudi Arabia is listed by BRICS as an invited country; accession has not been officially confirmed.",
+      "source": "Source: brics2026.gov.in. The editors checked the data on 07.12.2026; check again before publication.",
+      "cta": "What this means for your business"
+    }
+  },
+  "leadForm": {
+    "title": "Quick request",
+    "name": "Name",
+    "namePlaceholder": "How should we address you",
+    "phone": "Phone or WhatsApp",
+    "phonePlaceholder": "+7 700 000 00 00",
+    "cluster": "Cluster",
+    "clusterPlaceholder": "Choose a cluster",
+    "clusterUnknown": "Not sure yet",
+    "consent": "I agree to the processing of my personal data in accordance with the Privacy Policy.",
+    "consentLink": "Privacy Policy",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "success": "Request sent. A club manager will contact you.",
+    "errors": {
+      "name": "Enter your name.",
+      "phone": "Enter the number in international format, for example +77001234567.",
+      "cluster": "Choose a cluster.",
+      "consent": "Consent to personal data processing is required.",
+      "server": "Could not send the request. Please try again."
+    }
+  },
+  "footer": {
+    "columns": {
+      "club": "Club",
+      "participants": "For members",
+      "media": "Media and contacts",
+      "legal": "Legal information"
+    },
+    "links": {
+      "about": "About the club",
+      "brics": "BRICS and ALEMBIZ",
+      "president": "Club president",
+      "projects": "Projects",
+      "members": "Members",
+      "membership": "Membership",
+      "events": "Events",
+      "investors": "For investors",
+      "media": "Media center",
+      "contacts": "Contacts",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "cookies": "Cookie Policy",
+      "legalStatus": "Legal status of the club"
+    },
+    "socials": "Club social networks",
+    "rights": "All rights reserved."
+  },
+  "bricsPage": {
+    "meta": {
+      "title": "BRICS and ALEMBIZ: opportunities for Kazakhstan's business",
+      "description": "BRICS in plain words: countries, the union's history, Kazakhstan as a partner country and the role of the ALEMBIZ club. ALEMBIZ is not a BRICS body."
+    },
+    "anchors": {
+      "label": "On this page",
+      "what": "In plain words",
+      "countries": "Countries",
+      "history": "History",
+      "bank": "Bank and mechanisms",
+      "kazakhstan": "Kazakhstan",
+      "business": "For business",
+      "alembiz": "ALEMBIZ",
+      "video": "Sources"
+    },
+    "hero": {
+      "eyebrow": "BRICS and ALEMBIZ",
+      "title": "BRICS and ALEMBIZ: from a states' agenda to business links",
+      "lead": "BRICS is a union of states. ALEMBIZ is an independent business initiative: we explain what is happening in BRICS+ and help companies in Kazakhstan and Central Asia find partners and prepare projects."
+    },
+    "what": {
+      "eyebrow": "BRICS in plain words",
+      "title": "Five questions about BRICS",
+      "lead": "It is an intergovernmental mechanism of political and economic coordination. It is not a state, a currency union or a supranational organisation like the European Union.",
+      "cards": {
+        "who": {
+          "title": "Who takes part",
+          "text": "States with different political systems, economic models and levels of development. Full participation, partner-country status and attendance at BRICS+ meetings are different forms of involvement."
+        },
+        "why": {
+          "title": "What it is for",
+          "text": "Countries align their positions in three areas: politics and security, economy and finance, and humanitarian cooperation (education, science, health, culture)."
+        },
+        "how": {
+          "title": "How decisions are made",
+          "text": "By consensus. Each country keeps its sovereignty, and an agreed document does not create automatic obligations for individual companies."
+        },
+        "not": {
+          "title": "What BRICS is not",
+          "text": "Not a single state, not a common currency, not a supranational union. Only states take part in the union: no company, club or private person belongs to it."
+        },
+        "me": {
+          "title": "What it means for me",
+          "text": "For business it is an environment of opportunities: markets, forums, financing mechanisms, logistics. Results come not from declarations but from projects and agreements between companies."
+        }
+      },
+      "chain": {
+        "title": "How a BRICS year works",
+        "steps": [
+          "Country chairmanship",
+          "Priorities and working groups",
+          "Ministerial and expert meetings",
+          "Business forums",
+          "Agreeing documents",
+          "Leaders' summit and declaration",
+          "Implementation"
+        ],
+        "note": "A declaration records agreed directions. It does not mean that every project it mentions is already funded or launched."
+      }
+    },
+    "countries": {
+      "eyebrow": "Map and composition",
+      "title": "BRICS countries: full participants, partners and an invited country",
+      "lead": "Choose a country on the map or in the list. Full participation, partner-country status and attendance at BRICS+ meetings are different forms of involvement.",
+      "panel": "Selected country",
+      "pick": "Choose a country",
+      "kind": {
+        "member": "Full participant of the union.",
+        "invited": "Invited country. Accession has not been officially confirmed.",
+        "partner": "Partner country. The category was created after the 2024 summit in Kazan.",
+        "kz": "Partner country. The status has applied since 1 January 2025."
+      },
+      "since": {
+        "704": "Partner-country status: since 13 June 2025.",
+        "860": "Partner-country status: since 1 January 2025."
+      },
+      "data": "Population and GDP",
+      "dataNote": "Source: IMF or World Bank, with the year."
+    },
+    "history": {
+      "eyebrow": "Timeline",
+      "title": "BRICS history: 2001–2026",
+      "lead": "From an economic term to a union of states with an expanded membership: the key stages and what they meant.",
+      "items": {
+        "y2001": {
+          "title": "The term BRIC appears",
+          "text": "Recognition of the growing economic weight of Brazil, Russia, India and China."
+        },
+        "y2006": {
+          "title": "Regular dialogue between states begins",
+          "text": "A move from an economic concept to political coordination."
+        },
+        "y2009": {
+          "title": "First leaders' summit in Yekaterinburg",
+          "text": "A regular format of top-level meetings takes shape."
+        },
+        "y2011": {
+          "title": "South Africa joins",
+          "text": "The name BRICS appears and the geography widens."
+        },
+        "y2014": {
+          "title": "New Development Bank and the Contingent Reserve Arrangement",
+          "text": "A move to building financial mechanisms of cooperation."
+        },
+        "y2023": {
+          "title": "Decision to expand the union",
+          "text": "Wider geographic reach and greater economic diversity."
+        },
+        "y2024": {
+          "title": "Summit in Kazan",
+          "text": "The partner-country category is created and the financial and economic agenda develops."
+        },
+        "y2025": {
+          "title": "Brazil's chairmanship",
+          "text": "More attention to the Global South, trade, climate, health and artificial intelligence."
+        },
+        "y2026": {
+          "title": "18th summit in New Delhi",
+          "text": "Practical cooperation in the economy, technology, industry and infrastructure. India holds the chairmanship."
+        }
+      }
+    },
+    "bank": {
+      "eyebrow": "Financial mechanisms",
+      "title": "The New Development Bank and other BRICS mechanisms",
+      "lead": "The union has created its own institutions. They belong to the states: ALEMBIZ is not part of them, is not a bank and does not guarantee financing.",
+      "ndb": {
+        "title": "New Development Bank (NDB)",
+        "text": "Founded in 2014 and headquartered in Shanghai. The bank finances infrastructure and sustainable development projects.",
+        "check": "The current list of the bank's members and Kazakhstan's status are checked at ndb.int:"
+      },
+      "cra": {
+        "title": "Contingent Reserve Arrangement (CRA)",
+        "text": "Created in 2014. A mechanism for supporting the liquidity of the union's countries."
+      },
+      "council": {
+        "title": "BRICS Business Council",
+        "text": "The official business platform within the union's structure. It is formed by the countries' national chapters and works on trade, investment, finance, industry, infrastructure, energy and technology."
+      }
+    },
+    "kazakhstan": {
+      "eyebrow": "Kazakhstan",
+      "title": "Kazakhstan and BRICS: a partner country since 2025",
+      "lead": "Kazakhstan develops international cooperation in several directions at once: with BRICS, Central Asia, China, India, the USA, Japan, Korea and other economic centres.",
+      "stats": {
+        "partner": {
+          "value": "1 January 2025",
+          "text": "Kazakhstan received the status of a partner country."
+        },
+        "session": {
+          "value": "13 September 2026",
+          "text": "The President of Kazakhstan spoke at the Outreach/BRICS plus plenary session in New Delhi."
+        }
+      },
+      "prioritiesTitle": "Priorities of Kazakhstan's agenda",
+      "priorities": {
+        "trade": "Trade and economic ties",
+        "logistics": "Transport and logistics connectivity",
+        "minerals": "Critical minerals and their processing",
+        "energy": "Energy and agriculture",
+        "ai": "Artificial intelligence and digital infrastructure",
+        "water": "Water security"
+      },
+      "outlook": "In the club's assessment, for Kazakhstan this means a move from mostly raw-material exports to processing, production chains and the technology economy.",
+      "source": "Source: the club's materials “BRICS and ALEMBIZ”. Links to official publications:"
+    },
+    "business": {
+      "eyebrow": "For business",
+      "title": "What BRICS+ offers business: opportunities, not guarantees",
+      "lead": "The union widens the circle in which companies look for markets, suppliers and partners. None of the opportunities below arrives automatically.",
+      "cards": {
+        "markets": {
+          "title": "New markets",
+          "text": "More potential buyers, suppliers and partners in the Global South and beyond."
+        },
+        "payments": {
+          "title": "Settlements in national currencies",
+          "text": "A direction of development, not a guarantee: terms depend on what the parties agree and on the rules in force."
+        },
+        "logistics": {
+          "title": "Logistics corridors",
+          "text": "Transport connectivity and resilient supply chains between markets."
+        },
+        "tech": {
+          "title": "Technology cooperation",
+          "text": "Artificial intelligence, digital infrastructure, industrial cooperation, technology competences and production capacity."
+        }
+      },
+      "benchmarks": {
+        "title": "Three benchmarks from the 2026 chair",
+        "lead": "At the business forum in New Delhi the BRICS chair, India's prime minister, proposed three practical benchmarks to consider. These are proposals, not adopted commitments.",
+        "items": {
+          "barriers": "main trade barriers between the union's countries to identify and remove",
+          "startups": "startups a year to support in entering the markets of other countries of the union",
+          "links": "new business links between companies to build"
+        },
+        "source": "Source: speech at the business forum of the 18th summit. Link:"
+      }
+    },
+    "alembiz": {
+      "eyebrow": "ALEMBIZ and the BRICS+ agenda",
+      "title": "An honest model: business infrastructure, not a BRICS body",
+      "lead": "ALEMBIZ develops as an independent initiative. We help companies from Kazakhstan and abroad use the opportunities that cooperation among BRICS+ countries opens.",
+      "formulation": "The ALEMBIZ international business programme develops as an independent initiative and aims to build practical economic links between Kazakhstan, Central Asia and international markets.",
+      "is": {
+        "title": "What we do",
+        "items": [
+          "We help companies find partners: a catalogue, profiles, matching of business contacts",
+          "We organise B2B meetings and discussion of cooperation terms",
+          "We help prepare a project for independent assessment by potential participants: business model, technology, financial and legal preparation"
+        ]
+      },
+      "isNot": {
+        "title": "What we are not",
+        "items": [
+          "Not an official body of BRICS, the SCO or the UN",
+          "Not a government institution",
+          "Not a bank: we do not guarantee or insure",
+          "We do not promise contracts: we create conditions in which they can arise"
+        ]
+      },
+      "evidence": {
+        "title": "What documents confirm",
+        "lead": "We publish only what documents confirm. The details are checked against originals, and scans will appear after verification.",
+        "scan": "Document scan",
+        "items": {
+          "memorandum": {
+            "title": "Memorandum on economic cooperation with the MAKSM Association",
+            "date": "16.09.2024",
+            "text": "The memorandum itself states that it is not an international treaty."
+          },
+          "protocol": {
+            "title": "Protocol",
+            "date": "14.10.2024",
+            "text": "Subject of the protocol:"
+          },
+          "forum": {
+            "title": "IFE Forum BRICS-2024, Kazan",
+            "date": "16.10.2024",
+            "text": "Participation in the forum with a concept of a mobile business platform. The forum was organised by public organisations."
+          },
+          "maksm": {
+            "title": "MAKSM Order No. 17",
+            "date": "21.10.2024",
+            "text": "The club's founder was appointed regional representative for Central Asia and adviser to the president of the International Association MAKSM (IGMASS)."
+          },
+          "hyperion": {
+            "title": "Order No. 37, PO MNPC “Hyperion”",
+            "date": "24.10.2024",
+            "text": "The club's founder was appointed regional representative and adviser."
+          }
+        }
+      },
+      "wording": {
+        "title": "How to describe us correctly",
+        "lead": "Taking part in a business event or cooperating with a separate organisation does not give official authority from BRICS. So we use only these wordings:",
+        "items": [
+          "Participant of business forums in the BRICS and BRICS+ format",
+          "Partner of associations working on the BRICS agenda",
+          "Regional representative of the MAKSM Association for Central Asia"
+        ]
+      }
+    },
+    "sources": {
+      "eyebrow": "Video and sources",
+      "title": "Video and official sources",
+      "lead": "We only embed video from official channels and never re-upload it. Dates and figures on this page are checked against primary sources.",
+      "videoTitle": "Video from official channels",
+      "videoEmpty": "Videos from the official channels of the union and the chairmanship will appear here. The list is confirmed by the club:",
+      "listTitle": "Official sources",
+      "items": {
+        "india": {
+          "title": "India's chairmanship, 2026",
+          "text": "Chairmanship website: composition, programme, summit documents."
+        },
+        "ndb": {
+          "title": "New Development Bank",
+          "text": "The bank's members, projects, reports."
+        }
+      },
+      "more": "Other official publications:",
+      "external": "opens in a new tab"
+    },
+    "closing": {
+      "title": "We do not promise contracts. We create conditions in which they can arise.",
+      "lead": "Tell us which markets and partners you need, and the club will help prepare the project for independent assessment.",
+      "secondary": "How the club works"
+    }
+  }
+}

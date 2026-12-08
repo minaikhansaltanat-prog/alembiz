@@ -1,0 +1,15 @@
+/* ALEMBIZ design tokens v1.1 — единый источник цветов (см. ТЗ, раздел 7) */
+:root {
+  --alem-blue-50:#EEF2FA; --alem-blue-100:#D6E0F3; --alem-blue-300:#7F99D4;
+  --alem-blue-500:#2F51A0; --alem-blue-700:#233D7A; --alem-blue-900:#172852;
+  --navy-ink:#0F1E45;
+  --gold-100:#F6EDD6; --gold-300:#E6C77A; --gold-500:#C8A04A; --gold-700:#8A6A1F;
+  --paper:#F7F4EC; --white:#FFFFFF; --ink:#1A1F2E; --slate:#5B6478; --line:#DDE2EC;
+  --success:#1F8A5B; --warning:#B7791F; --error:#C0392B;
+  --cluster-1:#2F51A0; --cluster-2:#2E8C9A; --cluster-3:#C8A04A; --cluster-4:#5B4BB7; --cluster-5:#2F8F5B;
+  --font-heading:"Montserrat",system-ui,sans-serif; --font-body:"Inter",system-ui,sans-serif;
+  --font-quote:"Playfair Display",Georgia,serif;
+  --radius-card:16px; --radius-btn:12px; --radius-input:10px;
+  --shadow-1:0 4px 16px rgba(15,30,69,.08);
+}
+/* Не использовать --gold-500 как цвет текста на светлом фоне (контраст 2.45:1). Для текста — --gold-700. */
