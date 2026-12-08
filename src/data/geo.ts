@@ -73,29 +73,29 @@ export function toE164(a2: string, national: string): string | null {
 }
 
 // Kazakhstan: 3 cities of republican significance, 17 regions (oblys), plus Baikonur (content plan 8, TZ 5.4).
-// Names live in messages `geo.regions.<code>`. x/y: label point on the 1000x560 schematic map (src/components/members/KzMap.tsx).
+// Names live in messages `geo.regions.<code>`. lon/lat: approximate point for the region marker on the map (not a boundary).
 export const kzRegions = [
-  { code: "astana", kind: "city", x: 560, y: 175 },
-  { code: "almaty", kind: "city", x: 735, y: 470 },
-  { code: "shymkent", kind: "city", x: 505, y: 495 },
-  { code: "abai", kind: "region", x: 805, y: 255 },
-  { code: "akmola", kind: "region", x: 520, y: 140 },
-  { code: "aktobe", kind: "region", x: 230, y: 230 },
-  { code: "almatyRegion", kind: "region", x: 770, y: 405 },
-  { code: "atyrau", kind: "region", x: 110, y: 275 },
-  { code: "eastKz", kind: "region", x: 905, y: 215 },
-  { code: "zhambyl", kind: "region", x: 615, y: 450 },
-  { code: "zhetisu", kind: "region", x: 860, y: 370 },
-  { code: "westKz", kind: "region", x: 105, y: 160 },
-  { code: "karaganda", kind: "region", x: 640, y: 280 },
-  { code: "kostanay", kind: "region", x: 395, y: 115 },
-  { code: "kyzylorda", kind: "region", x: 390, y: 385 },
-  { code: "mangystau", kind: "region", x: 120, y: 420 },
-  { code: "pavlodar", kind: "region", x: 710, y: 110 },
-  { code: "northKz", kind: "region", x: 545, y: 55 },
-  { code: "turkestan", kind: "region", x: 480, y: 445 },
-  { code: "ulytau", kind: "region", x: 455, y: 285 },
-  { code: "baikonur", kind: "special", x: 340, y: 400 },
+  { code: "astana", kind: "city", lon: 71.43, lat: 51.13 },
+  { code: "almaty", kind: "city", lon: 76.89, lat: 43.24 },
+  { code: "shymkent", kind: "city", lon: 69.59, lat: 42.32 },
+  { code: "abai", kind: "region", lon: 79.3, lat: 48.6 },
+  { code: "akmola", kind: "region", lon: 69.4, lat: 52.6 },
+  { code: "aktobe", kind: "region", lon: 58.2, lat: 48.4 },
+  { code: "almatyRegion", kind: "region", lon: 76.2, lat: 44.6 },
+  { code: "atyrau", kind: "region", lon: 52.6, lat: 47.3 },
+  { code: "eastKz", kind: "region", lon: 83.6, lat: 49.4 },
+  { code: "zhambyl", kind: "region", lon: 72, lat: 44.3 },
+  { code: "zhetisu", kind: "region", lon: 79.4, lat: 45.3 },
+  { code: "westKz", kind: "region", lon: 51.2, lat: 50.4 },
+  { code: "karaganda", kind: "region", lon: 74.3, lat: 48.4 },
+  { code: "kostanay", kind: "region", lon: 63.6, lat: 51.4 },
+  { code: "kyzylorda", kind: "region", lon: 64.4, lat: 44.9 },
+  { code: "mangystau", kind: "region", lon: 53.6, lat: 44 },
+  { code: "pavlodar", kind: "region", lon: 76.4, lat: 52.2 },
+  { code: "northKz", kind: "region", lon: 69.4, lat: 54.1 },
+  { code: "turkestan", kind: "region", lon: 67.9, lat: 43.8 },
+  { code: "ulytau", kind: "region", lon: 66.8, lat: 48 },
+  { code: "baikonur", kind: "special", lon: 63.3, lat: 45.9 },
 ] as const;
 export type KzRegion = (typeof kzRegions)[number]["code"];
 

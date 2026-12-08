@@ -49,10 +49,10 @@ export const navSections: NavSection[] = [
     key: "members",
     href: "/members",
     links: [
-      { key: "clusters", href: "/members/clusters" },
-      { key: "regions", href: "/members/regions" },
-      { key: "countries", href: "/members/countries" },
-      { key: "communities", href: "/members/communities" },
+      { key: "clusters", href: "/members#filters" },
+      { key: "regions", href: "/members#map" },
+      { key: "countries", href: "/members#f-country" },
+      { key: "communities", href: "/members#f-community" },
     ],
   },
   {
@@ -89,7 +89,7 @@ export const navSections: NavSection[] = [
 ];
 
 // Sections that have their own page; the rest render the "coming soon" placeholder.
-export const builtSections: string[] = ["brics", "membership"];
+export const builtSections: string[] = ["brics", "membership", "members"];
 
 // Top-level sections that exist as routes (placeholders until each page is built).
 export const topSections = [

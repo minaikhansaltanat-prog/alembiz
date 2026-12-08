@@ -996,5 +996,65 @@
       ],
       "home": "Back to home"
     }
+  },
+  "membersPage": {
+    "meta": {
+      "title": "ALEMBIZ member directory",
+      "description": "ALEMBIZ club members by cluster, 38 directions, community, Kazakhstan region and country."
+    },
+    "hero": {
+      "eyebrow": "Member directory",
+      "title": "Who is already in the club — and who to build projects with",
+      "lead": "Find partners by cluster and direction, community, Kazakhstan region or country. The directory lists only club members who agreed to publish their profile.",
+      "primary": "Join the club"
+    },
+    "demo": "Demo data. The cards below are generated to test the filters and the map — they are not real people or companies. The directory will fill with members' profiles once they agree to publication.",
+    "demoName": "Demo member {n}",
+    "kind": {
+      "person": "Individual",
+      "company": "Company"
+    },
+    "directory": {
+      "mapTitle": "Members on the map of Kazakhstan",
+      "mapLead": "The number on a marker is how many members from that region match the current filters. Select a marker to show only that region; select it again to clear.",
+      "filtersTitle": "Directory filters",
+      "search": "Search",
+      "searchPlaceholder": "Name, company, direction, region…",
+      "cluster": "Cluster",
+      "direction": "Direction",
+      "community": "Community",
+      "region": "Kazakhstan region",
+      "country": "Country",
+      "tier": "Membership level",
+      "project": "Club project",
+      "verified": "QORJYN-X verified only",
+      "verifiedShort": "QORJYN-X verified",
+      "found": "Found: {n}",
+      "reset": "Reset filters",
+      "empty": "No one matches. Loosen or reset the filters.",
+      "all": "All"
+    },
+    "cta": {
+      "title": "Want to appear in the directory?",
+      "lead": "Apply for membership. Once approved, you decide whether to publish your profile and which fields to show; phone and e-mail are never shown in the public directory.",
+      "levels": "Membership levels"
+    },
+    "profile": {
+      "back": "All members",
+      "about": "About",
+      "aboutTodo": "filled in by the member after agreeing to publication",
+      "focus": "Cluster and directions",
+      "offer": "I offer",
+      "seek": "I am looking for",
+      "projects": "Club projects",
+      "noProjects": "Not in any club project yet.",
+      "awards": "Club awards",
+      "contactTitle": "Get in touch",
+      "contactText": "Only club members can message a member — through the platform, without revealing phone or e-mail.",
+      "verifyTitle": "QORJYN-X verification",
+      "verifyYes": "This profile is verified by QORJYN-X, the Trust Infrastructure Institute.",
+      "verifyNo": "This profile has not been verified by QORJYN-X yet.",
+      "similar": "Members in the same cluster"
+    }
   }
 }
