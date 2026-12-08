@@ -308,7 +308,7 @@ export default async function ProjectPage({ params }: { params: Params }) {
             <p className="mt-4 text-base text-muted">{form.lead}</p>
             <StatusDisclaimer variant="block" className="mt-8" />
           </div>
-          <ProjectForm slug={p.slug} locale={locale} copy={form} />
+          <ProjectForm target={`project:${p.slug}`} locale={locale} copy={form} />
         </div>
       </section>
     </>

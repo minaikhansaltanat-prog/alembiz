@@ -3,8 +3,8 @@
 import { CircleCheck, CircleExclamationPoint } from "lucide-react";
 import { useRef, useState, useTransition } from "react";
 import { Link } from "@/i18n/navigation";
-import { submitProjectRequest } from "@/lib/actions/project-request";
-import { projectIntents, validateProjectRequest, type ProjectErrors, type ProjectRequest } from "@/lib/projects/request";
+import { submitRequest } from "@/lib/actions/project-request";
+import { intentsByKind, validateProjectRequest, type ProjectErrors, type ProjectRequest, type RequestKind } from "@/lib/projects/request";
 
 export type ProjectFormCopy = {
   title: string;
@@ -28,9 +28,11 @@ export type ProjectFormCopy = {
 const empty: ProjectRequest = { intent: "join", name: "", organization: "", email: "", phone: "", message: "", consent: false };
 const order: (keyof ProjectRequest)[] = ["intent", "name", "email", "phone", "message", "consent"];
 
-// Content plan 6.1 project CTA: join / partner / invest (request) / question → CRM lead tagged with the project.
-export function ProjectForm({ slug, locale, copy, initialIntent = "join" }: { slug: string; locale: string; copy: ProjectFormCopy; initialIntent?: string }) {
-  const [r, setR] = useState<ProjectRequest>({ ...empty, intent: initialIntent });
+// Content plan 6.1 project CTA, event registration and media requests → CRM lead tagged with the target.
+export function ProjectForm({ target, locale, copy }: { target: string; locale: string; copy: ProjectFormCopy }) {
+  const kind = target.split(":")[0] as RequestKind;
+  const intents = intentsByKind[kind];
+  const [r, setR] = useState<ProjectRequest>({ ...empty, intent: intents[0] });
   const [errors, setErrors] = useState<ProjectErrors>({});
   const [server, setServer] = useState<"rate" | "crm" | null>(null);
   const [done, setDone] = useState(false);
@@ -45,12 +47,12 @@ export function ProjectForm({ slug, locale, copy, initialIntent = "join" }: { sl
   };
 
   const submit = () => {
-    const e = validateProjectRequest(r);
+    const e = validateProjectRequest(r, kind);
     setErrors(e);
     setServer(null);
     if (Object.keys(e).length) return focusFirst(e);
     start(async () => {
-      const res = await submitProjectRequest(slug, r, honeypot.current?.value ?? "", locale);
+      const res = await submitRequest(target, r, honeypot.current?.value ?? "", locale);
       if (res.status === "ok") return setDone(true);
       setErrors(res.errors);
       setServer(res.server ?? null);
@@ -97,7 +99,7 @@ export function ProjectForm({ slug, locale, copy, initialIntent = "join" }: { sl
       <fieldset className="field" {...a11y("intent")}>
         <legend>{copy.intent}</legend>
         <div className="grid gap-3 sm:grid-cols-2">
-          {projectIntents.map((k) => (
+          {intents.map((k) => (
             <label key={k} className="radio-card">
               <input type="radio" name="pr-intent" value={k} checked={r.intent === k} onChange={() => set("intent", k)} />
               {copy.intents[k]}

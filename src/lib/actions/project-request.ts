@@ -3,18 +3,20 @@
 import { headers } from "next/headers";
 import { projectBySlug } from "@/data/projects";
 import { getCrm } from "@/lib/crm/adapter";
-import { str, validateProjectRequest, type ProjectRequest, type ProjectResult } from "@/lib/projects/request";
+import { parseTarget, str, validateProjectRequest, type ProjectRequest, type ProjectResult } from "@/lib/projects/request";
 import { rateLimited } from "@/lib/rate-limit";
 
-// Content plan 6.1: project CTA → CRM lead tagged with the project, so the project office sees where it came from.
-export async function submitProjectRequest(slug: string, input: unknown, honeypot: string, locale: string): Promise<ProjectResult> {
+const leadKind = { project: "project-request", event: "event-registration", media: "media-request" } as const;
+
+// Request form → CRM lead tagged with its target, so the right office sees where it came from.
+export async function submitRequest(target: string, input: unknown, honeypot: string, locale: string): Promise<ProjectResult> {
   if (honeypot) return { status: "ok" };
-  const project = projectBySlug(slug);
-  if (!project) return { status: "error", errors: {}, server: "crm" };
+  const t = parseTarget(target);
+  if (!t) return { status: "error", errors: {}, server: "crm" };
 
   const h = await headers();
   const ip = (h.get("x-forwarded-for") ?? h.get("x-real-ip") ?? "local").split(",")[0].trim();
-  if (rateLimited(`project:${ip}`)) return { status: "error", errors: {}, server: "rate" };
+  if (rateLimited(`request:${ip}`)) return { status: "error", errors: {}, server: "rate" };
 
   const o = (input ?? {}) as Record<string, unknown>;
   const r: ProjectRequest = {
@@ -26,19 +28,20 @@ export async function submitProjectRequest(slug: string, input: unknown, honeypo
     message: str(o.message, 2000),
     consent: o.consent === true,
   };
-  const errors = validateProjectRequest(r);
+  const errors = validateProjectRequest(r, t.kind);
   if (Object.keys(errors).length) return { status: "error", errors };
 
+  const project = t.kind === "project" ? projectBySlug(t.key) : undefined;
   const result = await getCrm().createLead({
     name: r.name,
     phone: r.phone,
     email: r.email,
-    cluster: String(project.cluster),
+    cluster: project ? String(project.cluster) : "",
     locale: locale.slice(0, 8),
-    source: `project:${project.slug}`,
-    kind: "project-request",
-    tags: ["project", `project:${project.key}`, `intent:${r.intent}`],
-    details: { project: project.key, intent: r.intent, organization: r.organization, message: r.message, consentPd: "yes", consentAt: new Date().toISOString() },
+    source: target,
+    kind: leadKind[t.kind],
+    tags: [t.kind, `${t.kind}:${project?.key ?? t.key}`, `intent:${r.intent}`],
+    details: { target, intent: r.intent, organization: r.organization, message: r.message, consentPd: "yes", consentAt: new Date().toISOString() },
   });
   if (!result.ok) return { status: "error", errors: {}, server: "crm" };
   return { status: "ok" };

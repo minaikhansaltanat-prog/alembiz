@@ -1987,5 +1987,231 @@
         "primaryCta": "Join the Alliance"
       }
     }
+  },
+  "eventsPage": {
+    "meta": {
+      "title": "ALEMBIZ events",
+      "description": "The ALEMBIZ inauguration in Almaty, the international round table and the club's events calendar."
+    },
+    "index": {
+      "eyebrow": "Events",
+      "title": "Club events",
+      "lead": "The main event of the year is the ALEMBIZ inauguration in Almaty. The club will announce dates and the programme separately; registration is already open.",
+      "upcoming": "Upcoming events",
+      "dateTbd": "Date to be announced",
+      "dateTodo": "event date",
+      "open": "Details",
+      "calendarTitle": "Calendar",
+      "calendarText": "Other club events — B2B meetings, webinars, project presentations — will appear in the calendar once approved. Want to hear first? Register for the inauguration or join the club.",
+      "items": {
+        "inauguration": {
+          "name": "ALEMBIZ inauguration",
+          "place": "Almaty, Palace of the Republic",
+          "text": "The official launch of the club's international platform: an exhibition, the inauguration ceremony, a business programme and a strategy session — six days, as conceived."
+        },
+        "roundtable": {
+          "name": "International round table",
+          "place": "Almaty",
+          "text": "Pre-session of the inauguration: participants bring their own task and project and discuss them with experts and partners."
+        }
+      }
+    },
+    "inauguration": {
+      "meta": {
+        "title": "ALEMBIZ inauguration — Almaty, Palace of the Republic",
+        "description": "The ALEMBIZ inauguration: six days with an exhibition, the platform launch ceremony, a business programme and a strategy session. Registration for participants, exhibitors, investors and media."
+      },
+      "eyebrow": "ALEMBIZ inauguration",
+      "title": "A new starting point for international business",
+      "lead": "The official launch of the ALEMBIZ international platform: entrepreneurs, investors, experts and technology companies around new markets, capital and real projects.",
+      "facts": {
+        "city": "Almaty",
+        "venue": "Palace of the Republic",
+        "days": "6 days",
+        "people": "3,500 participants",
+        "peopleNote": "planned"
+      },
+      "register": "Register",
+      "accreditation": "Media accreditation",
+      "countdown": {
+        "label": "Starts in",
+        "days": "d",
+        "hours": "h",
+        "minutes": "min",
+        "tbd": "Date to be announced",
+        "todo": "inauguration date"
+      },
+      "about": {
+        "eyebrow": "What it is",
+        "title": "From idea to practical work",
+        "text": "The inauguration is the central stage of the ALEMBIZ launch. As conceived by the club, it brings together an international business community, project teams and investors, presents the 38 priority directions and lays the platform's digital infrastructure.",
+        "chain": [
+          "Idea",
+          "Launch",
+          "Opportunities",
+          "Projects",
+          "Investment",
+          "Result"
+        ]
+      },
+      "program": {
+        "eyebrow": "Programme",
+        "title": "Six days, one programme",
+        "lead": "The programme follows the club's concept. The exact schedule, halls and speakers will be published once approved.",
+        "days": [
+          {
+            "days": "Days 1–2",
+            "title": "International exhibition",
+            "text": "Presentations of companies, products, technologies and investment projects."
+          },
+          {
+            "days": "Day 3",
+            "title": "Inauguration ceremony",
+            "text": "The official platform launch: international strategy, 38 directions, investment initiatives and cooperation mechanisms."
+          },
+          {
+            "days": "Days 4–5",
+            "title": "Business and investment",
+            "text": "Industry presentations, negotiations, investment meetings and project work."
+          },
+          {
+            "days": "Day 6",
+            "title": "Strategy session",
+            "text": "A closed programme for entrepreneurs, investors and company leaders."
+          }
+        ]
+      },
+      "audience": {
+        "eyebrow": "Who it is for",
+        "title": "What each participant gets",
+        "items": [
+          {
+            "title": "Small business",
+            "text": "New clients, markets and growth tools."
+          },
+          {
+            "title": "Medium business",
+            "text": "Exports, scaling and new directions."
+          },
+          {
+            "title": "Large business",
+            "text": "International projects, technologies and investment opportunities."
+          },
+          {
+            "title": "Investor",
+            "text": "Access to projects and entrepreneurial teams."
+          }
+        ]
+      },
+      "speakers": {
+        "title": "Speakers",
+        "text": "The club will publish the speaker list once participation is confirmed.",
+        "todo": "inauguration speakers"
+      },
+      "venue": {
+        "title": "Venue",
+        "text": "Palace of the Republic, Almaty.",
+        "map": "Open on the map"
+      },
+      "tickets": {
+        "title": "Ways to take part",
+        "lead": "The club will announce quotas and prices together with the date. Once your request is confirmed you will receive an e-ticket with a QR code.",
+        "items": {
+          "participant": "Participant",
+          "exhibitor": "Exhibitor",
+          "investor": "Investor",
+          "media": "Media"
+        },
+        "price": "Price and quota",
+        "todo": "prices and quotas"
+      },
+      "stream": {
+        "title": "Live stream",
+        "text": "The stream link will appear here on the day of the inauguration."
+      },
+      "form": {
+        "title": "Registration",
+        "lead": "Your request goes to the organising committee. We will confirm participation and send an e-ticket once the date and quotas are announced.",
+        "intent": "I register as",
+        "intents": {
+          "participant": "Participant",
+          "exhibitor": "Exhibitor",
+          "investor": "Investor",
+          "media": "Media representative"
+        }
+      }
+    }
+  },
+  "mediaPage": {
+    "meta": {
+      "title": "ALEMBIZ media centre",
+      "description": "News, video, photos and the press kit of the ALEMBIZ club; accreditation and media requests."
+    },
+    "hero": {
+      "eyebrow": "Media centre",
+      "title": "News, materials and press requests",
+      "lead": "Official club news, video and the press kit. Journalists can request accreditation, interviews or materials."
+    },
+    "anchors": {
+      "label": "Media centre sections",
+      "news": "News",
+      "video": "Video",
+      "photo": "Photos",
+      "presskit": "Press kit",
+      "accreditation": "For media"
+    },
+    "news": {
+      "title": "News",
+      "empty": "The club's first news will appear after the portal launch. Subscribe to RSS so you don't miss it.",
+      "rss": "RSS feed",
+      "tags": "News will be tagged by project, cluster, region and country."
+    },
+    "video": {
+      "title": "Video",
+      "lead": "The club's own videos will appear once produced. Official BRICS videos are shown only with links to their original sources, in the BRICS and ALEMBIZ section.",
+      "items": {
+        "image": "ALEMBIZ image film",
+        "president": "Address of the club president",
+        "explainer": "\"BRICS in 3 minutes\" explainer",
+        "projects": "Flagship project videos"
+      },
+      "todo": "video in production",
+      "bricsLink": "Official BRICS videos"
+    },
+    "photo": {
+      "title": "Photos",
+      "text": "Photo galleries of club events will appear after the first events.",
+      "todo": "photo galleries"
+    },
+    "presskit": {
+      "title": "Press kit",
+      "lead": "The club logo in vector form. Use it unchanged, without state flags or third-party logos next to it.",
+      "logoFull": "Emblem, SVG",
+      "logoLockup": "Horizontal logo, SVG",
+      "logoMark": "Compact mark, SVG",
+      "bio": "Biography of the club president",
+      "photos": "Official photos",
+      "photosTodo": "official press photos"
+    },
+    "accreditation": {
+      "title": "For media",
+      "lead": "Event accreditation, interviews, comments and materials. We will reply to the e-mail in your request."
+    },
+    "form": {
+      "title": "Media request",
+      "lead": "Event accreditation, interviews, comments and materials. We will reply to the e-mail in your request.",
+      "intent": "Request topic",
+      "intents": {
+        "accreditation": "Event accreditation",
+        "interview": "Interview or comment",
+        "materials": "Materials and photos",
+        "question": "Other question"
+      },
+      "organization": "Outlet or channel"
+    },
+    "rss": {
+      "title": "ALEMBIZ — news",
+      "description": "News of the ALEMBIZ international club"
+    }
   }
 }

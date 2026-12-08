@@ -60,19 +60,19 @@ export const navSections: NavSection[] = [
     href: "/events",
     links: [
       { key: "inauguration", href: "/events/inauguration" },
-      { key: "roundtable", href: "/events/roundtable" },
-      { key: "calendar", href: "/events/calendar" },
+      { key: "roundtable", href: "/events#roundtable" },
+      { key: "calendar", href: "/events#calendar" },
     ],
   },
   {
     key: "media",
     href: "/media",
     links: [
-      { key: "news", href: "/media/news" },
-      { key: "video", href: "/media/video" },
-      { key: "photo", href: "/media/photo" },
-      { key: "presskit", href: "/media/presskit" },
-      { key: "accreditation", href: "/media/accreditation" },
+      { key: "news", href: "/media#news" },
+      { key: "video", href: "/media#video" },
+      { key: "photo", href: "/media#photo" },
+      { key: "presskit", href: "/media#presskit" },
+      { key: "accreditation", href: "/media#accreditation" },
     ],
   },
   {
@@ -89,7 +89,7 @@ export const navSections: NavSection[] = [
 ];
 
 // Sections that have their own page; the rest render the "coming soon" placeholder.
-export const builtSections: string[] = ["brics", "membership", "members", "projects"];
+export const builtSections: string[] = ["brics", "membership", "members", "projects", "events", "media"];
 
 // Top-level sections that exist as routes (placeholders until each page is built).
 export const topSections = [
