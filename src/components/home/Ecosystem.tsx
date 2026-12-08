@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { flagships, projectGroups } from "@/data/projects";
+import { flagships, projectGroups, projectHrefBySlug } from "@/data/projects";
 import { Link } from "@/i18n/navigation";
 import { flagshipIcons as icons, ProjectCard } from "@/components/projects/ProjectCard";
 import { ArrowLink } from "@/components/ui/LinkButton";
@@ -31,7 +31,7 @@ export async function Ecosystem() {
           {flagships.map((f, i) => (
               <li key={f.key} data-reveal style={rd((i % 3) * 80)}>
                 <ProjectCard
-                  href={`/projects/${f.slug}`}
+                  href={projectHrefBySlug(f.slug)}
                   name={t(`flagships.${f.key}.name`)}
                   text={t(`flagships.${f.key}.text`)}
                   status={f.status}

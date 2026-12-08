@@ -8,14 +8,14 @@ import { Placeholder } from "@/components/ui/Placeholder";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import { StatusDisclaimer } from "@/components/ui/StatusDisclaimer";
 import { clusters } from "@/data/clusters";
-import { projectBySlug, projectDirections, projects } from "@/data/projects";
+import { projectBySlug, projectDirections, projectHref, projects } from "@/data/projects";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { d, rd } from "@/lib/css";
 import { alternates } from "@/lib/seo";
 import { loose } from "@/lib/t";
 
-type Params = Promise<{ locale: string; slug: string }>;
+type Params = Promise<{ locale: string; group: string; slug: string }>;
 
 type PageCopy = {
   slogan: string;
@@ -33,26 +33,26 @@ const audienceKeys = ["person", "entrepreneur", "investor", "city", "partner"] a
 const sectionKeys = ["problem", "solution", "how", "audiences", "params", "clusters", "team", "roadmap", "documents", "news", "contact"] as const;
 
 export function generateStaticParams() {
-  return projects.map((p) => ({ slug: p.slug }));
+  return projects.map((p) => ({ group: p.group, slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
-  const { locale, slug } = await params;
+  const { locale, group, slug } = await params;
   const p = projectBySlug(slug);
-  if (!p) return {};
+  if (!p || p.group !== group) return {};
   const t = loose(await getTranslations("projects"));
   const title = t(`items.${p.key}.name`);
   const description = t(`items.${p.key}.text`);
-  return { title, description, alternates: alternates(locale, `/projects/${slug}`), openGraph: { title, description, url: `/${locale}/projects/${slug}` } };
+  return { title, description, alternates: alternates(locale, projectHref(p)), openGraph: { title, description, url: `/${locale}${projectHref(p)}` } };
 }
 
 // Content plan 6.1: one mini-portal template for every project, 12 blocks with a second-level navigation.
 // Flagships have full texts from their source documents; the rest show the essence and the request form until the club supplies texts.
 export default async function ProjectPage({ params }: { params: Params }) {
-  const { locale, slug } = await params;
+  const { locale, group, slug } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   const p = projectBySlug(slug);
-  if (!p) notFound();
+  if (!p || p.group !== group) notFound();
   const t = await getTranslations("projects");
   const tt = loose(t);
   const raw = t.raw as (key: string) => unknown;
@@ -72,7 +72,7 @@ export default async function ProjectPage({ params }: { params: Params }) {
           </Link>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <StatusBadge status={p.status} />
-            <Link href={`/projects#${p.group}`} className="text-sm underline underline-offset-4">
+            <Link href={`/projects/${p.group}`} className="text-sm underline underline-offset-4">
               {root(`home.ecosystem.groups.${p.group}`)}
             </Link>
           </div>

@@ -5,7 +5,7 @@ import { getTranslations } from "next-intl/server";
 import { Stethoscope } from "lucide-react";
 import { flagshipIcons, groupIcons, ProjectCard } from "@/components/projects/ProjectCard";
 import { StatusDisclaimer } from "@/components/ui/StatusDisclaimer";
-import { projectGroups, projects } from "@/data/projects";
+import { projectGroups, projectHref, projects } from "@/data/projects";
 import { routing } from "@/i18n/routing";
 import { d } from "@/lib/css";
 import { alternates } from "@/lib/seo";
@@ -49,7 +49,7 @@ export default async function ProjectsPage({ params }: { params: Params }) {
             <ul className="flex list-none flex-wrap gap-2.5 p-0">
               {projectGroups.map((g) => (
                 <li key={g}>
-                  <a href={`#${g}`} className="chip">
+                  <a href={`/${locale}/projects/${g}`} className="chip">
                     {groups(g)}
                   </a>
                 </li>
@@ -80,7 +80,7 @@ export default async function ProjectsPage({ params }: { params: Params }) {
                 {list.map((p) => (
                   <li key={p.key}>
                     <ProjectCard
-                      href={`/projects/${p.slug}`}
+                      href={projectHref(p)}
                       name={tt(`items.${p.key}.name`)}
                       text={tt(`items.${p.key}.text`)}
                       status={p.status}

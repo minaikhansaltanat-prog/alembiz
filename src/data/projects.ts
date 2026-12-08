@@ -90,3 +90,12 @@ export const projectBySlug = (slug: string) => projects.find((p) => p.slug === s
 
 // Date of the inauguration. TODO(client): the source documents give no date; keep null until it is announced (ISO 8601).
 export const inaugurationDate: string | null = null;
+
+export const isProjectGroup = (g: string): g is ProjectGroup => (projectGroups as readonly string[]).includes(g);
+export const projectsOf = (g: ProjectGroup) => projects.filter((p) => p.group === g).sort((a, b) => Number(!!b.flagship) - Number(!!a.flagship));
+/** Canonical project URL: /projects/<group>/<slug>. The old /projects/<slug> redirects here (next.config.ts). */
+export const projectHref = (p: Pick<Project, "group" | "slug">) => `/projects/${p.group}/${p.slug}`;
+export const projectHrefBySlug = (slug: string) => {
+  const p = projectBySlug(slug);
+  return p ? projectHref(p) : "/projects";
+};

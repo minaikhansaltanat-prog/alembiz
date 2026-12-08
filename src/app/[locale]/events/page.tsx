@@ -17,7 +17,7 @@ type Params = Promise<{ locale: string }>;
 // TODO(client): dates of both events; the roundtable has no landing of its own yet, so it opens the project page.
 const events = [
   { key: "inauguration", href: "/events/inauguration", date: inaugurationDate },
-  { key: "roundtable", href: "/projects/international-roundtable", date: null as string | null },
+  { key: "roundtable", href: "/projects/business/international-roundtable", date: null as string | null },
 ];
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {

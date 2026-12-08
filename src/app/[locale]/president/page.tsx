@@ -8,7 +8,7 @@ import { ArrowLink, LinkButton } from "@/components/ui/LinkButton";
 import { Placeholder } from "@/components/ui/Placeholder";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { StatusDisclaimer } from "@/components/ui/StatusDisclaimer";
-import { flagships } from "@/data/projects";
+import { flagships, projectHrefBySlug } from "@/data/projects";
 import { htmlLang, routing } from "@/i18n/routing";
 import { d, rd } from "@/lib/css";
 import { alternates } from "@/lib/seo";
@@ -187,7 +187,7 @@ export default async function PresidentPage({ params }: { params: Params }) {
             {flagships.map((f, i) => (
               <li key={f.key} data-reveal style={rd((i % 3) * 80)}>
                 <ProjectCard
-                  href={`/projects/${f.slug}`}
+                  href={projectHrefBySlug(f.slug)}
                   name={eco(`flagships.${f.key}.name`)}
                   text={eco(`flagships.${f.key}.text`)}
                   status={f.status}
