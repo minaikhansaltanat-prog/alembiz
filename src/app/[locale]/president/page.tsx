@@ -120,7 +120,7 @@ export default async function PresidentPage({ params }: { params: Params }) {
           <SectionHead eyebrow={t("activity.eyebrow")} title={t("activity.title")} id="activity-title" lead={t("activity.lead")} />
           <ul className="mt-10 grid list-none gap-4 p-0 md:grid-cols-2">
             {activity.map((key, i) => (
-              <li key={key} className="card flex flex-col gap-2 border-s-4 border-s-gold-500 p-6 md:p-7" data-reveal style={rd(i * 60)}>
+              <li key={key} className="card flex flex-col gap-2 p-6 md:p-7" data-reveal style={rd(i * 60)}>
                 <p className="font-heading text-sm font-semibold text-gold-ink">{tt(`facts.${key}.date`)}</p>
                 <h3 className="h4">{tt(`facts.${key}.text`)}</h3>
                 <p className="text-base text-muted">{tt(`facts.${key}.source`)}</p>
