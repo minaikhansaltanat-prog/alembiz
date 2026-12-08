@@ -79,17 +79,17 @@ export const navSections: NavSection[] = [
     key: "membership",
     href: "/membership",
     links: [
-      { key: "why", href: "/membership/why" },
-      { key: "levels", href: "/membership/levels" },
-      { key: "how", href: "/membership/how" },
-      { key: "faq", href: "/membership/faq" },
+      { key: "why", href: "/membership#why" },
+      { key: "levels", href: "/membership#levels" },
+      { key: "how", href: "/membership#how" },
+      { key: "faq", href: "/membership#faq" },
       { key: "apply", href: "/membership/apply" },
     ],
   },
 ];
 
 // Sections that have their own page; the rest render the "coming soon" placeholder.
-export const builtSections: string[] = ["brics"];
+export const builtSections: string[] = ["brics", "membership"];
 
 // Top-level sections that exist as routes (placeholders until each page is built).
 export const topSections = [
@@ -103,7 +103,9 @@ export const topSections = [
 ] as const;
 
 // Every sub-route that appears in the menus, as [section, ...rest] segments.
-export const subRoutes: string[][] = navSections.flatMap((s) =>
+export const subRoutes: string[][] = navSections
+  .filter((s) => !builtSections.includes(s.key))
+  .flatMap((s) =>
   s.links
     .map((l) => l.href.split("/").filter(Boolean))
     .filter((segments) => segments.length > 1 && segments[0] === s.key),

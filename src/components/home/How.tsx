@@ -24,7 +24,7 @@ export async function How() {
         </ol>
         <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between" data-reveal>
           <p className="max-w-2xl text-sm text-muted">{t("note")}</p>
-          <ArrowLink href="/membership/how">{t("cta")}</ArrowLink>
+          <ArrowLink href="/membership#how">{t("cta")}</ArrowLink>
         </div>
       </div>
     </section>

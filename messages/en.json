@@ -654,5 +654,347 @@
       "lead": "Tell us about your business or project, and a club manager will contact you with the next step.",
       "meeting": "Book a meeting"
     }
+  },
+  "geo": {
+    "regions": {
+      "astana": "Astana",
+      "almaty": "Almaty",
+      "shymkent": "Shymkent",
+      "abai": "Abai Region",
+      "akmola": "Akmola Region",
+      "aktobe": "Aktobe Region",
+      "almatyRegion": "Almaty Region",
+      "atyrau": "Atyrau Region",
+      "eastKz": "East Kazakhstan Region",
+      "zhambyl": "Zhambyl Region",
+      "zhetisu": "Zhetisu Region",
+      "westKz": "West Kazakhstan Region",
+      "karaganda": "Karaganda Region",
+      "kostanay": "Kostanay Region",
+      "kyzylorda": "Kyzylorda Region",
+      "mangystau": "Mangystau Region",
+      "pavlodar": "Pavlodar Region",
+      "northKz": "North Kazakhstan Region",
+      "turkestan": "Turkestan Region",
+      "ulytau": "Ulytau Region",
+      "baikonur": "Baikonur"
+    },
+    "communities": {
+      "business": "Business",
+      "art": "Arts and culture",
+      "science": "Science and education",
+      "media": "Media",
+      "medicine": "Medicine and social care",
+      "women": "Women leaders",
+      "youth": "Youth",
+      "international": "International partners",
+      "experts": "Experts"
+    },
+    "tiers": {
+      "participant": "Participant (online)",
+      "resident": "Resident",
+      "corporate": "Corporate member",
+      "strategic": "Strategic partner",
+      "honorary": "Honorary member / Charter supporter"
+    }
+  },
+  "membershipPage": {
+    "meta": {
+      "title": "ALEMBIZ club membership",
+      "description": "Why join, membership tiers, how to join in 4 steps, frequently asked questions and the application form."
+    },
+    "hero": {
+      "eyebrow": "Membership",
+      "title": "Become part of ALEMBIZ",
+      "lead": "The club connects entrepreneurs, companies, investors, experts and people in culture. We promise opportunities, not guarantees, and we say plainly what already works.",
+      "primary": "Fill in the application"
+    },
+    "anchors": {
+      "label": "On this page",
+      "why": "Why join",
+      "levels": "Membership tiers",
+      "how": "How to join",
+      "faq": "Questions and answers"
+    },
+    "levels": {
+      "eyebrow": "Membership tiers",
+      "title": "Five tiers, from online participation to strategic partnership",
+      "lead": "The names are working titles. The club approves the terms and fee of each tier.",
+      "price": "Fee",
+      "terms": "Terms",
+      "priceTodo": "Terms and fees are approved by the club",
+      "items": {
+        "participant": "For those starting out: a profile on the portal, access to events and the online community.",
+        "resident": "For entrepreneurs and experts who take part in B2B meetings and club projects.",
+        "corporate": "For companies: several employees under one organisation and a company page in the directory.",
+        "strategic": "For organisations that launch projects and programmes together with the club.",
+        "honorary": "For those who share the values of the Charter of the Architects of the Future and support the club."
+      },
+      "note": "Fee payment, where a tier has one, comes in the portal's second phase. Until the club decides, the site takes no payments."
+    },
+    "how": {
+      "eyebrow": "How to join",
+      "title": "Four steps",
+      "lead": "The application takes about 10 minutes. Your draft is saved on your device.",
+      "steps": {
+        "apply": {
+          "title": "Application",
+          "text": "Tell us who you are, what you offer and what you are looking for. You can start with the short form on the home page."
+        },
+        "call": {
+          "title": "Call and check",
+          "text": "A club manager contacts you by phone or WhatsApp to clarify the details."
+        },
+        "decision": {
+          "title": "Decision",
+          "text": "The club reviews the application and tells you its decision. A fee applies only if the tier has one."
+        },
+        "onboarding": {
+          "title": "Start",
+          "text": "Your account, a directory profile (only with your consent), a welcome meeting and a first B2B session within 30 days."
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "Questions and answers",
+      "title": "Frequently asked questions",
+      "items": {
+        "status": {
+          "q": "Is ALEMBIZ a BRICS body?",
+          "a": "No. ALEMBIZ is an independent international initiative. The club is not an official body of BRICS, the SCO, the UN or any government institution. Only states are members of BRICS."
+        },
+        "price": {
+          "q": "How much does membership cost?",
+          "a": "The club approves the terms and fees of each tier. We will publish them here once they are approved."
+        },
+        "who": {
+          "q": "Who can join?",
+          "a": "Individuals, sole proprietors, companies, organisations and public bodies, from Kazakhstan and other countries."
+        },
+        "documents": {
+          "q": "What do I need for the application?",
+          "a": "Your full name, contacts, country and city. Applicants from Kazakhstan also give their IIN or BIN. The manager asks for a presentation and logo after the call."
+        },
+        "catalog": {
+          "q": "Will my profile appear in the directory automatically?",
+          "a": "No. Your profile is published only with your separate consent, and you choose which fields are visible."
+        },
+        "guarantees": {
+          "q": "Does the club guarantee investment or contracts?",
+          "a": "No. The club helps you find partners, prepare a project and get to negotiations. Investors and partners make their own decisions."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to start?",
+      "lead": "Fill in the application, and a club manager will contact you with the next step."
+    }
+  },
+  "applyPage": {
+    "meta": {
+      "title": "ALEMBIZ club application form",
+      "description": "Step-by-step application to join the ALEMBIZ International Club: 5 steps, about 10 minutes."
+    },
+    "eyebrow": "Membership · application",
+    "title": "Member application",
+    "lead": "Five short steps. Your draft is saved on this device, except the IIN/BIN.",
+    "asideLabel": "Good to know",
+    "aside": {
+      "call": {
+        "title": "What happens next",
+        "text": "A club manager contacts you within a few working days by phone or WhatsApp."
+      },
+      "privacy": {
+        "title": "Your data",
+        "text": "Data is processed under the Law of the Republic of Kazakhstan “On Personal Data and Their Protection” and used only to review your application."
+      },
+      "verify": {
+        "title": "Directory only with consent",
+        "text": "Your profile appears in the member directory only if you separately agree to it."
+      }
+    }
+  },
+  "applyForm": {
+    "stepLabel": "Step {n} of {total}",
+    "steps": [
+      "About you",
+      "Location",
+      "Contacts",
+      "Interests",
+      "Review and consent"
+    ],
+    "next": "Next",
+    "back": "Back",
+    "submit": "Send application",
+    "sending": "Sending…",
+    "draftSaved": "We restored your draft.",
+    "draftClear": "Start over",
+    "draftNote": "Your draft is saved automatically.",
+    "optional": "optional",
+    "select": "Select",
+    "fields": {
+      "type": {
+        "label": "Who do you represent"
+      },
+      "fullName": {
+        "label": "Full name",
+        "placeholder": "First and last name"
+      },
+      "position": {
+        "label": "Position"
+      },
+      "company": {
+        "label": "Company or organisation"
+      },
+      "idNumber": {
+        "label": "IIN / BIN",
+        "hint": "12 digits. We verify the check digit; the number is not stored on your device."
+      },
+      "iin": {
+        "label": "IIN (individual identification number)"
+      },
+      "bin": {
+        "label": "BIN (business identification number)"
+      },
+      "regNumber": {
+        "label": "Company registration number"
+      },
+      "country": {
+        "label": "Country"
+      },
+      "region": {
+        "label": "Region of Kazakhstan"
+      },
+      "city": {
+        "label": "City"
+      },
+      "phone": {
+        "label": "Phone or WhatsApp"
+      },
+      "phoneCountry": {
+        "label": "Country code"
+      },
+      "messenger": {
+        "label": "Telegram or another messenger",
+        "placeholder": "@username"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "name@company.com"
+      },
+      "language": {
+        "label": "Preferred language"
+      },
+      "communities": {
+        "label": "Communities",
+        "hint": "You can choose several."
+      },
+      "cluster": {
+        "label": "Main cluster"
+      },
+      "directions": {
+        "label": "Directions",
+        "hint": "Up to three directions of the chosen cluster."
+      },
+      "offer": {
+        "label": "What you offer",
+        "placeholder": "Goods, services, technology, capacity, expertise"
+      },
+      "seek": {
+        "label": "What you are looking for",
+        "placeholder": "Market, partner, investor, technology, a role in a project"
+      },
+      "projects": {
+        "label": "ALEMBIZ projects of interest"
+      },
+      "bricsCountries": {
+        "label": "BRICS+ countries of interest"
+      },
+      "tier": {
+        "label": "Preferred membership tier"
+      },
+      "referrer": {
+        "label": "Who recommended you",
+        "placeholder": "Name of a club member"
+      }
+    },
+    "types": {
+      "person": "Individual",
+      "ie": "Sole proprietor",
+      "legal": "Legal entity",
+      "org": "Non-profit organisation",
+      "gov": "Public body"
+    },
+    "consents": {
+      "pd": "I agree to the collection and processing of my personal data under the Law of the Republic of Kazakhstan “On Personal Data and Their Protection”.",
+      "pdLink": "Privacy policy",
+      "catalog": "I agree to publish my profile in the member directory (I will choose the visible fields in my account).",
+      "news": "I want to receive club news and invitations."
+    },
+    "summaryTitle": "Check your details",
+    "errors": {
+      "required": "Please fill in this field.",
+      "format": "Please check the format.",
+      "tooLong": "The text is too long.",
+      "max3": "You can choose up to three directions.",
+      "checksum": "The number failed the check-digit test.",
+      "fields": {
+        "type": {
+          "required": "Choose who you represent."
+        },
+        "fullName": {
+          "required": "Enter your full name."
+        },
+        "company": {
+          "required": "Enter the company or organisation name."
+        },
+        "idNumber": {
+          "required": "Enter your IIN or BIN.",
+          "format": "An IIN/BIN has 12 digits.",
+          "checksum": "This IIN/BIN does not exist: check the digits."
+        },
+        "region": {
+          "required": "Choose a region."
+        },
+        "city": {
+          "required": "Enter your city."
+        },
+        "phone": {
+          "required": "Enter your phone number.",
+          "format": "This number does not fit the chosen country."
+        },
+        "email": {
+          "required": "Enter your email.",
+          "format": "Check the email, for example name@company.com."
+        },
+        "communities": {
+          "required": "Choose at least one community."
+        },
+        "cluster": {
+          "required": "Choose a cluster."
+        },
+        "tier": {
+          "required": "Choose a membership tier."
+        },
+        "consentPd": {
+          "required": "We cannot accept the application without consent to process personal data."
+        }
+      }
+    },
+    "server": {
+      "rate": "Too many attempts. Please try again in 10 minutes.",
+      "crm": "The application could not be sent. Please try again or call the club."
+    },
+    "success": {
+      "eyebrow": "Application received",
+      "title": "Thank you, your path to ALEMBIZ has started",
+      "text": "We have received your application. A confirmation will be sent to your email.",
+      "steps": [
+        "A club manager will contact you by phone or WhatsApp.",
+        "The club checks the details and tells you its decision.",
+        "Once approved: your account and a welcome meeting."
+      ],
+      "home": "Back to home"
+    }
   }
 }

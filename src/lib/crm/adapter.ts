@@ -8,6 +8,12 @@ export type Lead = {
   cluster: string;
   locale: string;
   source: string;
+  email?: string;
+  /** what produced the lead: short form, membership application, project request */
+  kind?: string;
+  tags?: string[];
+  /** extra form fields, flat strings so every CRM can store them */
+  details?: Record<string, string>;
 };
 
 export type CrmResult = { ok: true; id: string } | { ok: false };
@@ -21,7 +27,7 @@ class StubCrm implements CrmAdapter {
     // In production a missing CRM must fail loudly: the visitor must never be told a request was sent when nothing stored it.
     if (process.env.NODE_ENV === "production") return { ok: false };
     // No personal data in logs.
-    console.info("[crm:stub] lead accepted, not stored", { cluster: lead.cluster, locale: lead.locale, source: lead.source });
+    console.info("[crm:stub] lead accepted, not stored", { kind: lead.kind ?? "lead", cluster: lead.cluster, locale: lead.locale, source: lead.source });
     return { ok: true, id: "stub" };
   }
 }

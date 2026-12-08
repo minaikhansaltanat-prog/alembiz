@@ -1333,3 +1333,162 @@
     }
   }
 }
+
+/* ---------- Membership application ---------- */
+@layer components {
+  .progress {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--c-surface-2);
+    overflow: hidden;
+  }
+  .progress > span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--alem-blue-500);
+    transition: width 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  :root[data-theme="dark"] .progress > span {
+    background: var(--alem-blue-300);
+  }
+  .stepper {
+    display: none;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: st;
+  }
+  @media (min-width: 768px) {
+    .stepper {
+      display: flex;
+      gap: 6px 18px;
+      flex-wrap: wrap;
+    }
+  }
+  .stepper li {
+    counter-increment: st;
+    color: var(--c-muted);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.8125rem;
+  }
+  .stepper li::before {
+    content: counter(st) ". ";
+  }
+  .stepper li[data-state="current"] {
+    color: var(--c-fg);
+  }
+  .stepper li[data-state="done"] {
+    color: var(--c-link);
+  }
+  .chip-check:has(input:checked) {
+    background: var(--c-fg);
+    color: var(--c-canvas);
+    border-color: var(--c-fg);
+  }
+  .chip-check:has(input:focus-visible),
+  .radio-card:has(input:focus-visible) {
+    outline: 3px solid var(--c-focus);
+    outline-offset: 2px;
+  }
+  .chip-check[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  fieldset.field {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  fieldset.field legend {
+    margin-bottom: 8px;
+  }
+  .radio-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 54px;
+    padding: 0.7rem 1rem;
+    border: 1.5px solid var(--c-rule-strong);
+    border-radius: var(--radius-input);
+    background: var(--c-surface);
+    font-size: 0.975rem;
+    cursor: pointer;
+  }
+  .radio-card input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--alem-blue-500);
+  }
+  .radio-card:has(input:checked) {
+    border-color: var(--alem-blue-500);
+    box-shadow: 0 0 0 1px var(--alem-blue-500);
+  }
+  fieldset[aria-invalid="true"] .radio-card {
+    border-color: var(--error);
+  }
+  :root[data-theme="dark"] .field-error {
+    color: #ff9b8f;
+  }
+  .cert {
+    background: radial-gradient(60% 70% at 85% 10%, rgb(200 160 74 / 0.28), transparent 70%), linear-gradient(160deg, #172852, #0f1e45);
+    border: 1.5px solid var(--gold-500);
+    color: var(--c-fg);
+    box-shadow: inset 0 0 0 6px rgb(15 30 69), inset 0 0 0 7px rgb(230 199 122 / 0.45), var(--shadow-pop-v);
+  }
+}
+
+/* ---------- Membership page ---------- */
+@layer components {
+  .tier {
+    overflow: hidden;
+  }
+  .tier__bar {
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 4px;
+    background: var(--c-rule-strong);
+  }
+  .tier[data-tone="gold"] .tier__bar {
+    background: var(--gold-500);
+  }
+  .tier[data-tone="blue"] .tier__bar {
+    background: var(--alem-blue-500);
+  }
+  .faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 64px;
+    padding: 1rem 1.5rem;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 1.0625rem;
+    line-height: 1.35;
+    cursor: pointer;
+    list-style: none;
+  }
+  .faq summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq summary:focus-visible {
+    outline: 3px solid var(--c-focus);
+    outline-offset: -3px;
+    border-radius: var(--radius-card);
+  }
+  .faq__icon {
+    transition: transform 0.2s ease;
+  }
+  .faq[open] .faq__icon {
+    transform: rotate(180deg);
+  }
+}
+
+/* gold-700 drops to ~4.3:1 on the gold-tinted disclaimer box over Paper; a deeper gold keeps the TODO pill at 4.5:1+ */
+:root:not([data-theme="dark"]) .disclaimer--block:not(.on-dark *) {
+  --c-gold-ink: #6f5313;
+}

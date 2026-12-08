@@ -6,7 +6,7 @@ import { AudienceTabs, type Audience } from "./AudienceTabs";
 // href = where each audience's call to action leads.
 const audiences = [
   { key: "entrepreneur", href: "/membership/apply" },
-  { key: "company", href: "/membership/levels" },
+  { key: "company", href: "/membership#levels" },
   { key: "investor", href: "/investors" },
   { key: "culture", href: "/membership/apply" },
   { key: "expert", href: "/membership/apply" },
@@ -41,7 +41,7 @@ export async function Why() {
         </div>
 
         <div className="mt-10" data-reveal>
-          <LinkButton href="/membership/levels" variant="primary" arrow>
+          <LinkButton href="/membership#levels" variant="primary" arrow>
             {t("cta")}
           </LinkButton>
         </div>

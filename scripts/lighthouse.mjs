@@ -23,6 +23,8 @@ try {
       .flatMap((c) => c.auditRefs.map((r) => a[r.id]))
       .filter((x) => x && x.score !== null && x.score < 0.9 && x.scoreDisplayMode === "binary");
     for (const f of failed) console.log(`   fail: ${f.id} — ${f.title}`);
+    const lcpEl = a["largest-contentful-paint-element"]?.details?.items?.[0]?.items?.[0]?.node;
+    if (lcpEl) console.log(`   LCP element: ${lcpEl.selector} ${lcpEl.snippet?.slice(0, 120)}`);
   }
 } finally {
   await chrome.kill();
