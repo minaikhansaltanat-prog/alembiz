@@ -1,4 +1,4 @@
-import { Building, GraduationCap, Network, Radio, Rocket, Sprout, type LucideIcon } from "lucide-react";
+import { Briefcase, Building, Building2, Clapperboard, Globe, GraduationCap, HeartPulse, Network, Radio, Rocket, Sprout, Wheat, type LucideIcon } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import type { ProjectStatus } from "@/data/projects";
@@ -39,3 +39,5 @@ export function ProjectCard({ href, name, text, status, accent, Icon, open }: Pr
     </Link>
   );
 }
+
+export const groupIcons = { business: Briefcase, cities: Building2, education: GraduationCap, culture: Clapperboard, health: HeartPulse, agro: Wheat, international: Globe } as const;

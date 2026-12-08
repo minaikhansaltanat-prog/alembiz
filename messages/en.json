@@ -1056,5 +1056,936 @@
       "verifyNo": "This profile has not been verified by QORJYN-X yet.",
       "similar": "Members in the same cluster"
     }
+  },
+  "projects": {
+    "meta": {
+      "title": "ALEMBIZ projects",
+      "description": "All ALEMBIZ club projects in seven groups: status, essence and the next step for each project."
+    },
+    "index": {
+      "eyebrow": "Project ecosystem",
+      "title": "Club projects — from idea to partnership",
+      "lead": "Each project is its own mini-portal with a status, an essence and a clear next step. Almost all projects are at the concept stage today, and we show that honestly.",
+      "groupsLabel": "Project groups",
+      "flagship": "Flagship",
+      "open": "Open project",
+      "count": "Projects in the group: {n}",
+      "healthNote": "Medical projects work only through licensed partners. Information on this portal is not medical advice."
+    },
+    "template": {
+      "breadcrumb": "All projects",
+      "group": "Group",
+      "docs": "Club documents No.",
+      "nav": "Project sections",
+      "sections": {
+        "problem": "Problem",
+        "solution": "Solution",
+        "how": "How it works",
+        "audiences": "Who it is for",
+        "params": "Key facts",
+        "clusters": "Clusters",
+        "team": "Team",
+        "roadmap": "Roadmap",
+        "documents": "Documents",
+        "news": "News",
+        "contact": "Take part"
+      },
+      "solutionIs": "What it is",
+      "solutionIsNot": "What it is not",
+      "audiences": {
+        "person": "Individual",
+        "entrepreneur": "Entrepreneur",
+        "investor": "Investor",
+        "city": "City and state",
+        "partner": "International partner"
+      },
+      "paramsNote": "Figures follow the club's concept and will be refined.",
+      "clustersLead": "Directions of the ALEMBIZ classification the project involves. Select one to find members in the directory.",
+      "teamText": "The project team and participants will appear here once the club confirms them.",
+      "teamTodo": "project team",
+      "roadmapNote": "Stages without dates: the club will announce timing when the project moves to preparation.",
+      "documentsText": "The investor presentation is available on request after signing an NDA.",
+      "documentsCta": "Request the presentation",
+      "newsText": "No project news yet.",
+      "preparing": "The full project mini-portal is in preparation: the club will provide texts and materials once approved. You can already ask a question or register interest — your request goes to the project office.",
+      "summaryTitle": "About the project"
+    },
+    "form": {
+      "title": "Take part in the project",
+      "lead": "Choose how you want to take part. The request goes to the project office tagged with this project; we will reply by e-mail or phone.",
+      "intent": "I want to",
+      "intents": {
+        "join": "Join the project",
+        "partner": "Become a partner",
+        "invest": "Invest (request)",
+        "question": "Ask a question"
+      },
+      "name": "Full name",
+      "organization": "Organisation (optional)",
+      "email": "E-mail",
+      "phone": "Phone (optional)",
+      "message": "Message",
+      "messageHint": "Briefly: who you are and what you offer or look for.",
+      "consent": "I agree to the processing of my personal data to answer this request.",
+      "privacy": "Privacy policy",
+      "submit": "Send request",
+      "sending": "Sending…",
+      "ok": "Request sent. The project office will contact you.",
+      "errors": {
+        "required": "Fill in this field.",
+        "email": "Check the e-mail address.",
+        "phone": "Check the phone number.",
+        "consent": "We cannot process the request without your consent.",
+        "rate": "Too many requests in a row. Try again in a few minutes.",
+        "crm": "The request could not be sent. Try again later or write to us."
+      }
+    },
+    "items": {
+      "office": {
+        "name": "ALEMBIZ_BRICS+ Office",
+        "text": "The club's international business office where ideas meet capital: company and product presentations, B2B meetings, cooperation.",
+        "cta": "Book a meeting"
+      },
+      "inauguration": {
+        "name": "Inauguration of the international platform",
+        "text": "Almaty, Palace of the Republic: as conceived, six days with an exhibition, the inauguration and a business forum.",
+        "cta": "Register"
+      },
+      "roundtable": {
+        "name": "International round table",
+        "text": "Pre-session of the inauguration: participants bring their own task and project and discuss them with experts and partners.",
+        "cta": "Submit a project"
+      },
+      "millionaires": {
+        "name": "World Millionaires Network",
+        "text": "A closed business community where an introduction leads to the next step — a joint project.",
+        "cta": "Request an invitation"
+      },
+      "charter": {
+        "name": "Charter of the Architects of the Future supporters' club",
+        "text": "The club's value core: dignity, sovereignty of meaning, a multipolar world.",
+        "cta": "Sign the Charter"
+      },
+      "qorjyn": {
+        "name": "QORJYN-X — Trust Infrastructure Institute",
+        "text": "From profile to deal: verification, expert review, structuring and support.",
+        "cta": "Get verified"
+      },
+      "stability": {
+        "name": "ALEMBIZ Financial Stability Centre",
+        "text": "Working title. Coordination of financial partners, project support and risk monitoring — no guarantees or insurance.",
+        "cta": "Submit a project for review"
+      },
+      "arrs": {
+        "name": "ARRS",
+        "text": "A commercial model where a sale becomes the start of the next deal. Positioned as a loyalty model pending a legal opinion.",
+        "cta": "Join the pilot"
+      },
+      "toptom": {
+        "name": "Toptom",
+        "text": "Digital demand pooling: a retail buyer gets a wholesale price.",
+        "cta": "Pre-register"
+      },
+      "jana": {
+        "name": "Jana-Alem",
+        "text": "An innovative digital city-platform in Baikonur, framed by five clusters.",
+        "cta": "Request residency"
+      },
+      "cities": {
+        "name": "City Cooperation Network",
+        "text": "Cities as nodes of a network economy: capital, technology and production in one system.",
+        "cta": "Propose a city"
+      },
+      "akeler": {
+        "name": "Akeler Armany",
+        "text": "A city of the future in the Alatau foothills with the Digital Harbor ALEMBIZ.",
+        "cta": "Become an investor or resident"
+      },
+      "expoCity": {
+        "name": "International Exhibition City",
+        "text": "As conceived: 1,500 ha and 14 country pavilions.",
+        "cta": "Book a pavilion"
+      },
+      "diplomacy": {
+        "name": "Global Symbol of Diplomacy",
+        "text": "Concept of the 77-metre «Ğasyrlar» complex in Akeler Armany.",
+        "cta": "Become a patron"
+      },
+      "horses": {
+        "name": "Global Horse Breeding Industry",
+        "text": "A cluster built on the principle \"one place — the whole industry\".",
+        "cta": "Send an investment request"
+      },
+      "university": {
+        "name": "World University of Natural Intelligence",
+        "text": "A new-generation education city: people, AI, science and business in one system.",
+        "cta": "Pre-register"
+      },
+      "parasatty": {
+        "name": "Parasatty Aru Academy",
+        "text": "From girl to woman, from tradition to new business, from idea to the future.",
+        "cta": "Become a student"
+      },
+      "aiCourses": {
+        "name": "Artificial intelligence courses",
+        "text": "\"Learn → amplify yourself with AI → create → launch → grow\": levels from schoolchildren to entrepreneurs.",
+        "cta": "Sign up for a course"
+      },
+      "aru": {
+        "name": "Aru Academy (ages 1–17)",
+        "text": "A child's development path: Aru → Tulga → Ult → Bolashak → Qogam.",
+        "cta": "Enrol a child"
+      },
+      "livingHuman": {
+        "name": "Living Human Academy",
+        "text": "The \"human operating system\" for the age of artificial intelligence.",
+        "cta": "Sign up"
+      },
+      "media": {
+        "name": "Global South Media Sovereignty Alliance",
+        "text": "A media network connecting business, countries and audiences.",
+        "cta": "Join the Alliance"
+      },
+      "alemKvanta": {
+        "name": "\"Alem-Kvanta. Seven Faces of Evolution\"",
+        "text": "A film, a series and a digital environment about people and evolution.",
+        "cta": "Become a film partner"
+      },
+      "cinema": {
+        "name": "Cinema and screenplays",
+        "text": "The club's film projects: screenplays and producer requests.",
+        "cta": "Send a producer request"
+      },
+      "culturalCapital": {
+        "name": "Cultural Capital",
+        "text": "Culture as infrastructure of the economy.",
+        "cta": "Take part"
+      },
+      "heritage": {
+        "name": "Cultural heritage of the indigenous people",
+        "text": "A living system of memory and knowledge.",
+        "cta": "Share an archive or take part"
+      },
+      "livingHistory": {
+        "name": "\"Living History of Kazakhstan\"",
+        "text": "From the heritage of the Great Steppe to a global cultural system.",
+        "cta": "Take part"
+      },
+      "shai": {
+        "name": "Qazaqstan Shai Dasturi",
+        "text": "A restaurant and tourism network built on Kazakh tea culture.",
+        "cta": "Franchise and partnership"
+      },
+      "ladies": {
+        "name": "\"For Lovely Ladies!\"",
+        "text": "A show contest and a platform for women.",
+        "cta": "Apply to take part"
+      },
+      "longevity": {
+        "name": "Alem-Shagyn residence",
+        "text": "Active longevity: club → centre → network → platform.",
+        "cta": "Sign up"
+      },
+      "reproductive": {
+        "name": "Reproductive health",
+        "text": "Working title. A medical ecosystem and patient pathway — only through licensed partners.",
+        "cta": "Consult a partner"
+      },
+      "recovery": {
+        "name": "Recovery Medicine",
+        "text": "A personal recovery plan after chemotherapy — only through licensed partner clinics.",
+        "cta": "Contact a partner clinic"
+      },
+      "helpMom": {
+        "name": "\"Help Mom\"",
+        "text": "A family support pathway.",
+        "cta": "Get support or volunteer"
+      },
+      "erkinEl": {
+        "name": "Erkin El International Foundation",
+        "text": "Family, culture, capital and the heritage of generations.",
+        "cta": "Join the foundation"
+      },
+      "amaranth": {
+        "name": "Amaranth — a new growth point",
+        "text": "One resource — food, feed and other products.",
+        "cta": "Become a producer or buyer"
+      },
+      "oop": {
+        "name": "OUC — Organization of United Chambers",
+        "text": "A model project (an unofficial club document) and the concept of a 50 ha complex.",
+        "cta": "Support the initiative"
+      },
+      "tradeChamber": {
+        "name": "World Trade Chamber",
+        "text": "A deal ecosystem: product + market + capital.",
+        "cta": "Join the Chamber"
+      },
+      "ars": {
+        "name": "ARS World Chamber",
+        "text": "Mediation, arbitration, partner checks and reputation.",
+        "cta": "Request a partner check"
+      },
+      "silkRoad": {
+        "name": "Great Silk Road 2.0",
+        "text": "Almaty × ALEMBIZ_BRICS+: a living journey through the cultures of countries.",
+        "cta": "Propose a country partnership"
+      }
+    },
+    "pages": {
+      "office": {
+        "slogan": "A club business office where ideas meet capital, technology meets the market, and companies meet partners.",
+        "summary": "ALEMBIZ_BRICS+ is a concept for an international business office of the ALEMBIZ club: a place for company and product presentations, B2B meetings and partner search. It is a club initiative, not an office or body of BRICS.",
+        "problem": {
+          "title": "A familiar situation: you have a business or an idea, but not the right people nearby",
+          "items": [
+            "A manufacturer needs a customer, and a customer needs a reliable manufacturer.",
+            "An investor needs a strong project, and a project needs an investor.",
+            "A technology needs a market, and an exporter needs new buyers.",
+            "An international company needs a local partner.",
+            "A startup often needs expertise, a team, a client, a pilot and capital all at once."
+          ]
+        },
+        "solution": {
+          "text": "The concept proposes an international business office of the ALEMBIZ club: a business environment where companies present themselves, find their direction, meet the right people and discuss joint projects. A business is seen not in isolation but as part of a larger economic system. The core principle: not just to present yourself, but to find who you can grow with.",
+          "is": [
+            "A place for presentations, B2B meetings, negotiations and business programmes",
+            "One environment of 5 clusters and 38 economic directions",
+            "An international track for cooperation with partners from BRICS+ countries and the Global South"
+          ],
+          "isNot": [
+            "Not a guarantee of a contract or investment after a meeting",
+            "Not just a business club or an event venue",
+            "Not an office, body or representation of BRICS"
+          ]
+        },
+        "how": [
+          {
+            "title": "Introduction",
+            "text": "The company explains what it does, which problems it solves and where it wants to go."
+          },
+          {
+            "title": "Choosing a direction",
+            "text": "The business joins the suitable cluster and economic direction."
+          },
+          {
+            "title": "Commercial packaging",
+            "text": "A clear presentation of the company, product, project or programme is prepared."
+          },
+          {
+            "title": "Finding business contacts",
+            "text": "Possible partners, suppliers, clients, investors, experts and international contacts are identified."
+          },
+          {
+            "title": "Meeting",
+            "text": "A B2B meeting, forum, exhibition, delegation, business mission or negotiations."
+          },
+          {
+            "title": "Developing cooperation",
+            "text": "If interest is mutual, the parties discuss a joint project and later a move into new markets and regions."
+          }
+        ],
+        "audiences": {
+          "person": "A specialist or expert can find an environment for professional contacts and for taking part in projects in their field.",
+          "entrepreneur": "Small, medium and large businesses can present their company, find a supplier, client or partner, and then develop exports and joint projects.",
+          "investor": "An investor can get to know projects from many industries and look for growth points, beyond watching presentations.",
+          "city": "A city or region can use the office as a place where local business meets investors, technology and international partners.",
+          "partner": "A foreign company can look for local partners in Kazakhstan and Central Asia: producers, suppliers, investors, a site for production or a joint venture."
+        },
+        "params": [
+          {
+            "label": "Format",
+            "value": "International business office of the ALEMBIZ club (concept)"
+          },
+          {
+            "label": "Structure",
+            "value": "6 floors, from a first-contact venue to closed negotiations (concept)"
+          },
+          {
+            "label": "Clusters",
+            "value": "5 clusters (concept)"
+          },
+          {
+            "label": "Directions",
+            "value": "38 economic directions (concept)"
+          },
+          {
+            "label": "Company route",
+            "value": "7 steps, from introduction to scaling"
+          },
+          {
+            "label": "Geography",
+            "value": "Kazakhstan, Central Asia, Eurasia, BRICS+ countries and the Global South"
+          }
+        ],
+        "roadmap": [
+          {
+            "stage": "Floor 1: business arena",
+            "text": "Forums, B2B meetings, exhibitions, presentations and negotiations as the place of first contact."
+          },
+          {
+            "stage": "Floors 2–3: economic clusters",
+            "text": "5 clusters and 38 directions where a company finds its own business environment."
+          },
+          {
+            "stage": "Floor 4: international hub",
+            "text": "International delegations, associations, experts and business missions for building international contacts."
+          },
+          {
+            "stage": "Floor 5: working office",
+            "text": "Support for companies, organising negotiations and developing partnerships."
+          },
+          {
+            "stage": "Floor 6: business lounge",
+            "text": "Strategic meetings, closed negotiations and shaping new projects."
+          },
+          {
+            "stage": "Digital track",
+            "text": "ALEMBIZ digital harbor: AI, data, IT and digital platforms connecting technology to the real economy."
+          }
+        ],
+        "primaryCta": "Book a meeting"
+      },
+      "university": {
+        "slogan": "A university-city where human natural intelligence and AI work as one system.",
+        "summary": "A concept for a next-generation education city: study, science, technology and business on one territory and in one international network. Participation is planned to start with the first partners and programs.",
+        "problem": {
+          "title": "A familiar situation",
+          "items": [
+            "Professions change faster than study programs.",
+            "Companies move to AI, while people lack the skills to work with it.",
+            "Study, research and business live apart from each other.",
+            "Learning once for a whole lifetime no longer works.",
+            "A small business can hardly build its own lab, AI team and international network."
+          ]
+        },
+        "solution": {
+          "text": "The concept proposes a university built around people, technology and the real economy rather than around faculties. It develops as an education city: universities, schools, laboratories, R&D, startup hubs, corporate schools and business spaces joined in one environment. Its core is the link between human natural intelligence and artificial intelligence.",
+          "is": [
+            "An education city and a network of international hubs",
+            "One environment for study, research, projects and partnerships",
+            "The Alem-Bilim program as its intellectual core"
+          ],
+          "isNot": [
+            "Not a classic university simply scaled up",
+            "Not a contest between human and machine",
+            "Not a guarantee of employment, income or investment results"
+          ]
+        },
+        "how": [
+          {
+            "title": "Potential",
+            "text": "Assessment of abilities, strengths, interests and cognitive profile."
+          },
+          {
+            "title": "Knowledge and AI",
+            "text": "An individual learning path and mastery of AI tools for study, profession and business."
+          },
+          {
+            "title": "Skill",
+            "text": "Turning knowledge into practical competencies."
+          },
+          {
+            "title": "Project",
+            "text": "Applying competencies in a specific industry within five clusters of economic structures."
+          },
+          {
+            "title": "Partner",
+            "text": "Bringing in experts, companies, universities and technology teams."
+          },
+          {
+            "title": "Capital, market, scale",
+            "text": "Promising solutions may move into an investment track, reach customers and expand to new industries and countries."
+          }
+        ],
+        "audiences": {
+          "person": "A student, specialist or researcher can go from study and practice to their own project and team.",
+          "entrepreneur": "An entrepreneur brings an idea, product or technology and connects what is missing: knowledge, AI, a team, partners, a market.",
+          "investor": "Under the concept, participation is shaped around a specific project with its structure, terms, risks and strategy; it is not a promise of returns.",
+          "city": "A city or region can host a campus or regional hub and adapt programs to its local culture and market.",
+          "partner": "A university, research center or technology company can contribute programs, professors and laboratories and join the international network."
+        },
+        "params": [
+          {
+            "label": "Format",
+            "value": "education city and a global network of hubs (per the concept)"
+          },
+          {
+            "label": "Economic clusters",
+            "value": "5 (per the concept)"
+          },
+          {
+            "label": "Economic structures",
+            "value": "38 (per the concept)"
+          },
+          {
+            "label": "Program core",
+            "value": "Alem-Bilim, 7 principles"
+          },
+          {
+            "label": "Learning path",
+            "value": "9 steps, from potential to scale"
+          },
+          {
+            "label": "Learning formats",
+            "value": "online, campus, AI, corporate, R&D, startup, international"
+          }
+        ],
+        "roadmap": [
+          {
+            "stage": "Education core",
+            "text": "The first programs, teachers and partners."
+          },
+          {
+            "stage": "Labs and R&D",
+            "text": "Connecting laboratories and research teams."
+          },
+          {
+            "stage": "Business and startups",
+            "text": "Participation of companies, corporate schools and startup programs."
+          },
+          {
+            "stage": "Investment track",
+            "text": "Work with specific projects and investors on their own terms."
+          },
+          {
+            "stage": "International hubs",
+            "text": "Regional hubs with a common standard, adapted to each territory."
+          },
+          {
+            "stage": "Global network",
+            "text": "From one university to a university-city and a network of hubs."
+          }
+        ],
+        "primaryCta": "Pre-register"
+      },
+      "jana": {
+        "slogan": "A digital city at Baikonur: a place where business finds capital, technology, partners and markets",
+        "summary": "Jana-Alem is a concept for an innovative digital city at Baikonur, an international platform for business, technology, investment and production. Its frame is five clusters and 38 economic directions.",
+        "problem": {
+          "title": "You know this situation",
+          "items": [
+            "A good product, but few customers outside your own city.",
+            "An idea, but no technology, team or capital to launch it.",
+            "Production capacity, but not enough orders or access to a new market.",
+            "No clear answer to who to team up with or how to find a reliable international partner.",
+            "Growth stops at the borders of your own region."
+          ]
+        },
+        "solution": {
+          "text": "Jana-Alem is proposed as an innovative digital city at Baikonur: one economic environment where an entrepreneur, investor, manufacturer, technology company and international partner can meet. Five clusters set the frame, 38 directions fill it with real business, and the value appears where they intersect. The principle: bring your own resource and find a new connection for it.",
+          "is": [
+            "An environment where ideas, technology, capital, production and markets meet",
+            "A map of new combinations across 38 directions, such as AI and agriculture or production and logistics",
+            "A platform for partnerships, joint projects and international cooperation"
+          ],
+          "isNot": [
+            "Not a promise of ready-made success or guaranteed results",
+            "Not another business club, office or presentation",
+            "Not a finished system: under the concept, the ecosystem is only being formed"
+          ]
+        },
+        "how": [
+          {
+            "title": "Resource",
+            "text": "A participant arrives with what they already have: an idea, a business, technology, production, capital, a team or market access."
+          },
+          {
+            "title": "Matching",
+            "text": "Missing elements are sought inside the ecosystem: a partner, expertise, infrastructure."
+          },
+          {
+            "title": "Project",
+            "text": "The match becomes a project: a clear task, a team and an economic model."
+          },
+          {
+            "title": "Launch",
+            "text": "The project moves to launch: investment, production and promotion."
+          },
+          {
+            "title": "Market",
+            "text": "Sales, export and new customers, including on international markets."
+          },
+          {
+            "title": "Scale",
+            "text": "Growth through new territories, new partners and new directions."
+          }
+        ],
+        "audiences": {
+          "person": "For specialists and team leaders: a place to apply knowledge and find projects, partners and colleagues with matching expertise.",
+          "entrepreneur": "For small, medium and large business: bring your own resource and find the missing link, whether technology, production, capital, cooperation or a new market.",
+          "investor": "A chance to look beyond a single asset: infrastructure, technology, production, digital projects, logistics, tourism, medicine, education. Financial terms and participation parameters are set separately for each project.",
+          "city": "The concept gives Baikonur's space heritage a new economic function: space, technology, business, investment, market.",
+          "partner": "A new entry point for an international company and a route outward for a local one: Kazakhstan, Central Asia, Eurasia, BRICS+, Asia, the Middle East, the Global South."
+        },
+        "params": [
+          {
+            "label": "Location",
+            "value": "Baikonur, Kazakhstan"
+          },
+          {
+            "label": "Frame",
+            "value": "5 clusters and 38 economic directions"
+          },
+          {
+            "label": "Format",
+            "value": "International platform for business, technology, investment and production"
+          },
+          {
+            "label": "Ways to take part",
+            "value": "Partnership, investment in individual projects, residency, technology cooperation, joint ventures, international cooperation"
+          },
+          {
+            "label": "Status",
+            "value": "Concept; the ecosystem is only being formed"
+          }
+        ],
+        "roadmap": [
+          {
+            "stage": "Forming the ecosystem",
+            "text": "Under the concept, the first projects, partnerships, technology directions and international links are emerging now."
+          },
+          {
+            "stage": "Matching resources",
+            "text": "Participants combine capital, technology, ideas, production, knowledge and markets through partners, expertise and infrastructure."
+          },
+          {
+            "stage": "Projects",
+            "text": "Projects take shape with a clear task, a team and an economic model."
+          },
+          {
+            "stage": "Launch",
+            "text": "Projects move to launch: investment, production, promotion."
+          },
+          {
+            "stage": "Market and scale",
+            "text": "Sales, export and new customers, then new territories, partners and directions."
+          }
+        ],
+        "primaryCta": "Request residency"
+      },
+      "cities": {
+        "slogan": "The city as a platform: a network where business, capital and technology find each other",
+        "summary": "A concept for an international economic ecosystem that connects cities, business, technology, capital, industry, knowledge and markets. Each city gets a digital development profile, from version 0.1 to 5.0.",
+        "problem": {
+          "title": "You know this situation…",
+          "items": [
+            "An entrepreneur has a product but no market.",
+            "The technology exists, but there is no customer or production.",
+            "An investor needs a strong project, not just an idea.",
+            "A city needs new enterprises, specialists and modern solutions.",
+            "Everyone holds a part of the future, but without links these parts stay separate."
+          ]
+        },
+        "solution": {
+          "text": "The proposal is a city cooperation network: an international economic ecosystem in which a city acts as a platform for people, companies, capital, technology, industry, infrastructure and knowledge. A participant arrives with their own resource, and the system helps connect it with what is missing. Each city profile shows what is happening in its economy and where it is heading.",
+          "is": [
+            "An international economic ecosystem of cities",
+            "A single digital system with a profile and version for each city",
+            "A way to connect one participant's resource with another's need"
+          ],
+          "isNot": [
+            "Not yet another union",
+            "Not a company directory",
+            "Not an ordinary investment platform"
+          ]
+        },
+        "how": [
+          {
+            "title": "A participant brings a resource",
+            "text": "An idea, product, technology, production capacity, capital, expertise, customers or international contacts. Company size does not matter."
+          },
+          {
+            "title": "The resource is connected to a partner",
+            "text": "A product looks for a partner, technology for production, a project for capital, production for logistics and a market."
+          },
+          {
+            "title": "The city gets a digital profile",
+            "text": "The profile covers the development version, 5 circuits, 38 economic structures, projects, companies, investment, technology, infrastructure and international links."
+          },
+          {
+            "title": "Project launch and market entry",
+            "text": "Partner, project, launch, product, market, scale. Investment terms are set separately for each project."
+          },
+          {
+            "title": "The city moves to a new version",
+            "text": "Growth in companies, projects, capital, technology and international links lifts the city along the scale from 0.1 to 5.0, and the cycle starts again."
+          },
+          {
+            "title": "The network grows with its participants",
+            "text": "The more cities join, the more links, possible projects and economic activity there are."
+          }
+        ],
+        "audiences": {
+          "person": "For specialists, students and researchers: more teams, projects and jobs where knowledge and skills can be applied.",
+          "entrepreneur": "From a coffee shop or IT service to manufacturing and logistics: a local product can find a partner, a new city and a new market.",
+          "investor": "Instead of a single point, an investor sees a map of opportunities: city, sector, project, team, partners, market. Terms are defined for each project separately.",
+          "city": "A city is seen not as a territory but as a platform and an entry point to a wider economy: new companies, technology, production, jobs, exports and international links.",
+          "partner": "An international company gets a route into the region, and a Kazakhstani company a route outward: Central Asia, Eurasia, BRICS+, Asia, the Middle East and the Global South."
+        },
+        "params": [
+          {
+            "label": "Status",
+            "value": "Concept"
+          },
+          {
+            "label": "Circuits",
+            "value": "5 circuits: Technology, Capital, Industry, Trust & Global Cooperation, People"
+          },
+          {
+            "label": "Economic structures",
+            "value": "38 structures within one system"
+          },
+          {
+            "label": "City version scale",
+            "value": "From 0.1 (Start) to 5.0 (Global city)"
+          },
+          {
+            "label": "Route in the concept",
+            "value": "Kazakhstan, Central Asia, Eurasia, BRICS+, Asia, the Middle East, the Global South"
+          }
+        ],
+        "roadmap": [
+          {
+            "stage": "0.1 Start",
+            "text": "The city connects to the system."
+          },
+          {
+            "stage": "1.0 Connect",
+            "text": "The first business links are formed."
+          },
+          {
+            "stage": "2.0 Grow",
+            "text": "Growth of business, projects and investment activity."
+          },
+          {
+            "stage": "3.0 Global",
+            "text": "International economic integration."
+          },
+          {
+            "stage": "4.0 Smart",
+            "text": "AI, digitalisation, automation and smart infrastructure."
+          },
+          {
+            "stage": "5.0 Global city",
+            "text": "An international economic centre."
+          }
+        ],
+        "primaryCta": "Propose a city"
+      },
+      "parasatty": {
+        "slogan": "From girl to woman, from tradition to new business, from an idea to the future",
+        "summary": "A concept for an academy that combines education, culture, AI, mentoring and entrepreneurship and guides a woman from finding herself to leaving a legacy. The idea is to turn abilities and cultural heritage into real opportunities.",
+        "problem": {
+          "title": "You know this situation…",
+          "items": [
+            "Technology and AI move faster than people can work out who they want to be.",
+            "Cultural heritage — ornaments, crafts, language, cuisine — stays in the past and does not become a product.",
+            "A young woman has many abilities but no clear path, no mentor and no circle of like-minded people.",
+            "Authority is easily confused with fame or wealth, and trust is hard to verify."
+          ]
+        },
+        "solution": {
+          "text": "The proposal is the Parasatty Aru Academy — a place where a woman can walk the whole path: \"I am looking for myself\" → \"I know who I am\" → \"I can\" → \"I create\" → \"I help others\". The academy combines education, culture, personal development, AI and entrepreneurship, and helps turn abilities into real opportunities.",
+          "is": [
+            "A clear development path in seven stages, from \"Aru\" to \"El anasy\"",
+            "An environment of mentors, partners and like-minded people around a long-term community",
+            "A system of recognition by deeds: a \"golden list\", higher statuses and orders"
+          ],
+          "isNot": [
+            "Not a rejection of phones and technology, but learning to manage them",
+            "Not a list of celebrities or the wealthy: authority cannot be bought or inherited",
+            "Not a closed club: higher statuses are reviewed in new election cycles"
+          ]
+        },
+        "how": [
+          {
+            "title": "Find yourself and your roots",
+            "text": "Getting to know oneself, one's culture, family history, style and abilities (the \"Aru\" stage)."
+          },
+          {
+            "title": "Learn to think and to be mature",
+            "text": "Working with information, technology and AI, making independent decisions, ethics, communication culture and responsibility (the \"Zerde\" and \"Parasat\" stages)."
+          },
+          {
+            "title": "Create your own product",
+            "text": "Knowledge becomes action: a project, profession, brand, business, cultural product or digital service, from idea to customer and income (the \"Isker aru\" stage)."
+          },
+          {
+            "title": "Bring together a team and partners",
+            "text": "Finding a team and partners, negotiating, entering new markets (the \"Aru-leader\" stage)."
+          },
+          {
+            "title": "Pass on experience",
+            "text": "A participant becomes a mentor: she teaches, supports and helps young people (the \"Ulagatty aru\" and \"El anasy\" stages)."
+          }
+        ],
+        "audiences": {
+          "person": "A young woman or woman who wants to find herself, learn modern skills and AI, create her own project and meet a mentor.",
+          "entrepreneur": "A woman entrepreneur or small business owner: business knowledge, partners, mentors and a possible route to a new market.",
+          "investor": "By the concept, this is a system rather than a single product: education, culture, creative industries, women's entrepreneurship, AI and a digital platform. Investment areas and terms are to be defined separately.",
+          "city": "A platform for women's entrepreneurship, cultural and creative industries and mentoring; regional sites are proposed to open on the ready-made concept.",
+          "partner": "A partner joins an ecosystem rather than just placing a logo: joint products, programmes, a new audience, support for entrepreneurs and international links."
+        },
+        "params": [
+          {
+            "label": "Status",
+            "value": "Concept"
+          },
+          {
+            "label": "Development path",
+            "value": "7 stages, from \"Aru\" to \"El anasy\" (per the concept)"
+          },
+          {
+            "label": "Higher statuses",
+            "value": "5 statuses, including \"El anasy\" (per the concept)"
+          },
+          {
+            "label": "Recognition areas (orders)",
+            "value": "5: culture, mentoring, ethics and trust, innovation, family and cultural continuity (per the concept)"
+          },
+          {
+            "label": "Election cycle for higher statuses",
+            "value": "every 5 years (per the concept)"
+          },
+          {
+            "label": "Scaling",
+            "value": "Kazakhstan → Central Asia → BRICS+ → Global South → the world (planned model)"
+          }
+        ],
+        "roadmap": [
+          {
+            "stage": "Flagship academy",
+            "text": "Creating the lead academy with programmes, a brand and a mentoring system."
+          },
+          {
+            "stage": "Digital platform",
+            "text": "Building a platform to support learning, community and mentoring."
+          },
+          {
+            "stage": "Educational, cultural and commercial products",
+            "text": "Launching educational programmes and products based on cultural heritage together with partners."
+          },
+          {
+            "stage": "Regional sites",
+            "text": "Opening new sites on the ready-made concept, programmes and brand."
+          },
+          {
+            "stage": "International network",
+            "text": "Growing the Parasatty Aru network from Kazakhstan towards BRICS+ and the Global South."
+          }
+        ],
+        "primaryCta": "Become a student"
+      },
+      "media": {
+        "slogan": "Media as business infrastructure: from a publication to a contact, a partnership and a project",
+        "summary": "The Global South Media Sovereignty Alliance is a concept for a network where media, bloggers, experts and businesses help each other find partners and markets. Its digital core is the Alembiz media ecosystem.",
+        "problem": {
+          "title": "A familiar situation: plenty of opportunities, too few connections between them",
+          "items": [
+            "A company publishes its story, but after the views nothing happens.",
+            "Investors look for projects and projects look for capital, yet they never meet.",
+            "Media and bloggers build an audience but cannot turn trust into business contacts.",
+            "Language, culture and presentation habits block the way to another country's market.",
+            "Everyone lives in the same world, but in different information spaces."
+          ]
+        },
+        "solution": {
+          "text": "The Alliance is proposed as a network of media, bloggers, experts and companies. In it, a publication is not the end but an entry point into business contacts: a video, an article or an interview can lead to a partner, an investor or an international contact. The digital core is Alembiz, an international business media ecosystem that combines data, AI and a professional team.",
+          "is": [
+            "A media-based infrastructure for business interaction",
+            "A network built on one principle: trust matters more than reach",
+            "An environment that helps find a partner, a market and a project"
+          ],
+          "isNot": [
+            "Not another media platform or advertising network",
+            "Not a company directory or just a business club",
+            "Not a promise of guaranteed results or returns"
+          ]
+        },
+        "how": [
+          {
+            "title": "Digital profile",
+            "text": "A participant creates a profile of business opportunities: what they produce, what they seek, which markets interest them."
+          },
+          {
+            "title": "Media and data",
+            "text": "A publication, video, interview or analysis attracts attention and presents the participant to the network."
+          },
+          {
+            "title": "AI analysis and search",
+            "text": "AI and the team identify who may be interested: companies, investors, producers, technologies, countries."
+          },
+          {
+            "title": "Contact and b2b",
+            "text": "Contact points are created, followed by b2b meetings, delegations, pitches and sector sessions, online and offline."
+          },
+          {
+            "title": "Translating meaning",
+            "text": "The synthetic translation lab helps adapt not only words but also context, arguments and presentation."
+          },
+          {
+            "title": "Project",
+            "text": "Negotiations may grow into a pilot project, a partnership, localisation or an export route."
+          }
+        ],
+        "audiences": {
+          "person": "Journalists, bloggers and experts can move from \"we publish\" to \"we create business connections\"; young specialists and students get a path into real projects through the Institute of Practical Media Engineering.",
+          "entrepreneur": "Come with one task: a client, an investor, a producer, a technology or entry into another market. The concept turns it into an individual route.",
+          "investor": "Access to an entrepreneurial environment and a flow of projects. No guaranteed returns are promised, and every project is assessed independently.",
+          "city": "A city or region can present its industries and projects to an international audience through the network of media and business contacts.",
+          "partner": "An international partner can join as an information, sector, content or analytical partner and take part in the network's b2b meetings."
+        },
+        "params": [
+          {
+            "label": "Status",
+            "value": "Concept"
+          },
+          {
+            "label": "Digital core",
+            "value": "Alembiz, an international business media ecosystem"
+          },
+          {
+            "label": "Economic directions",
+            "value": "38 in five clusters (per the concept)"
+          },
+          {
+            "label": "Expansion route",
+            "value": "Kazakhstan, Central Asia, Eurasia, BRICS+, Global South, other markets (per the concept)"
+          },
+          {
+            "label": "Development stages",
+            "value": "6 epochs (per the concept)"
+          }
+        ],
+        "roadmap": [
+          {
+            "stage": "Infopulse",
+            "text": "Information starts to move."
+          },
+          {
+            "stage": "Media synthesis",
+            "text": "Information connects with business."
+          },
+          {
+            "stage": "Contour synthesis",
+            "text": "Business connects with the network."
+          },
+          {
+            "stage": "System architecture",
+            "text": "The network turns into stable infrastructure."
+          },
+          {
+            "stage": "Era synthesis",
+            "text": "AI, capital, technology and international ties start working together."
+          },
+          {
+            "stage": "Civilisational contour",
+            "text": "A long-term system of cooperation between people, companies, cultures and economic spaces is built."
+          }
+        ],
+        "primaryCta": "Join the Alliance"
+      }
+    }
   }
 }
