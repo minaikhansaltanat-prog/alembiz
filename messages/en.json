@@ -542,5 +542,117 @@
       "lead": "Tell us which markets and partners you need, and the club will help prepare the project for independent assessment.",
       "secondary": "How the club works"
     }
+  },
+  "presidentPage": {
+    "meta": {
+      "title": "Melyatkhan Khairanov, President of the ALEMBIZ club",
+      "description": "Founder and president of the ALEMBIZ International Club. International activity confirmed by documents, the club's vision and its projects."
+    },
+    "hero": {
+      "eyebrow": "Club president"
+    },
+    "name": "Melyatkhan Khairanov",
+    "initials": "MK",
+    "role": "Founder and President of the ALEMBIZ International Club",
+    "quote": "Not one more organisation for the sake of status, but a working system that connects human potential, international ties, entrepreneurship, investment and technology.",
+    "photoAlt": "Portrait of Melyatkhan Khairanov. The club will provide the official photo.",
+    "facts": {
+      "maksm": {
+        "date": "21.10.2024",
+        "text": "Regional representative for Central Asia and adviser to the president of the International Association MAKSM (IGMASS)",
+        "source": "MAKSM Order No. 17 of 21.10.2024",
+        "short": "Appointed regional representative for Central Asia and adviser to the president of the MAKSM Association (IGMASS), Order No. 17."
+      },
+      "hyperion": {
+        "date": "24.10.2024",
+        "text": "Regional representative and adviser of PO MNPC “Hyperion”",
+        "source": "PO MNPC “Hyperion” Order No. 37 of 24.10.2024",
+        "short": "Appointed regional representative and adviser of PO MNPC “Hyperion”, Order No. 37."
+      },
+      "forum": {
+        "date": "16.10.2024",
+        "text": "Participant of the international IFE Forum BRICS-2024 (Kazan)",
+        "source": "Presented the concept of a mobile business platform. The forum was organised by public organisations.",
+        "short": "Spoke at IFE Forum BRICS-2024 in Kazan with the concept of a mobile business platform."
+      },
+      "memorandum": {
+        "date": "16.09.2024",
+        "text": "Initiator of the memorandum on economic cooperation with the MAKSM Association",
+        "source": "Memorandum of 16.09.2024. Its text states that it is not an international treaty.",
+        "short": "Memorandum on economic cooperation with the MAKSM Association signed."
+      }
+    },
+    "activity": {
+      "eyebrow": "International activity",
+      "title": "Only what documents confirm",
+      "lead": "Each entry rests on a signed document. Scans will appear on this page once they are checked against the originals.",
+      "scan": "Document scan"
+    },
+    "vision": {
+      "eyebrow": "Vision",
+      "title": "From an idea to a result",
+      "lead": "The club is designed as a system in which every idea has a clear path to a working project.",
+      "formulaLabel": "The club's formula",
+      "formula": {
+        "idea": "Idea",
+        "technology": "Technology",
+        "market": "Market",
+        "partner": "Partner",
+        "project": "Project",
+        "result": "Result"
+      },
+      "cards": {
+        "clusters": {
+          "figure": "5 × 38",
+          "title": "Five clusters, 38 directions",
+          "text": "Industry, trade and logistics, finance, technology and human capital: one shared map that members use to find each other."
+        },
+        "system": {
+          "figure": "Person + Meaning + System",
+          "title": "The club's formula",
+          "text": "People and trust at the centre, technology as the tool, capital as the means of building projects."
+        }
+      },
+      "cta": "Clusters and directions"
+    },
+    "chronology": {
+      "eyebrow": "Chronology",
+      "title": "Key dates",
+      "lead": "Dates are taken from signed documents. Earlier events will appear once the club approves them.",
+      "next": "Public launch of the ALEMBIZ International Club"
+    },
+    "projects": {
+      "eyebrow": "Projects",
+      "title": "The club's flagship projects",
+      "lead": "Every project shows its status; most of them are still at the concept stage."
+    },
+    "media": {
+      "eyebrow": "For the press",
+      "title": "Address, biography and press kit",
+      "lead": "The club prepares these materials. Until they are published, this page marks them as missing.",
+      "video": {
+        "title": "Video address by the president",
+        "text": "2–3 minutes, with subtitles in every portal language."
+      },
+      "items": {
+        "bio": {
+          "title": "Biography",
+          "text": "One verified version: full name, holding company details, milestones."
+        },
+        "presskit": {
+          "title": "Press photos and press kit",
+          "text": "Official high-resolution photos for publication."
+        },
+        "meeting": {
+          "title": "Meeting with the president",
+          "text": "For corporate members of the club, by appointment."
+        }
+      }
+    },
+    "cta": {
+      "title": "Join the club",
+      "lead": "Tell us about your business or project, and a club manager will contact you with the next step.",
+      "meeting": "Book a meeting"
+    }
   }
 }

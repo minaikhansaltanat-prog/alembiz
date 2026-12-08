@@ -94,7 +94,6 @@ export const builtSections: string[] = ["brics"];
 // Top-level sections that exist as routes (placeholders until each page is built).
 export const topSections = [
   ...navSections.map((s) => s.key).filter((key) => !builtSections.includes(key)),
-  "president",
   "investors",
   "contacts",
   "privacy",
