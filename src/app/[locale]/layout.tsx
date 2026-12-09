@@ -60,6 +60,8 @@ export default async function RootLayout({ children, params }: { children: React
     url: siteUrl,
     logo: `${siteUrl}/brand/logo-mark.svg`,
     description: meta("description"),
+    foundingLocation: { "@type": "Country", name: "Kazakhstan" },
+    areaServed: "Worldwide",
   };
 
   return (

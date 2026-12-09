@@ -2,7 +2,7 @@
   "meta": {
     "complete": false,
     "title": "ALEMBIZ — an international club where ideas meet capital",
-    "description": "ALEMBIZ international club: a Kazakhstan business platform for cooperation with BRICS+ countries and the Global South. Projects, member directory, membership.",
+    "description": "ALEMBIZ is an independent international club founded in Kazakhstan: a business platform for cooperation with BRICS+ countries and the Global South. Projects, members, membership.",
     "ogLocale": "en_US"
   },
   "common": {
@@ -133,7 +133,7 @@
     "hero": {
       "eyebrow": "International club · Almaty",
       "title": "ALEMBIZ — an international club where ideas meet capital",
-      "subtitle": "A Kazakhstan business platform for cooperation with BRICS+ countries and the Global South",
+      "subtitle": "An international business platform for cooperation with BRICS+ countries and the Global South",
       "primary": "Become a member",
       "secondary": "Learn about BRICS+",
       "countersLabel": "The club in numbers",
@@ -258,7 +258,7 @@
   },
   "bricsPage": {
     "meta": {
-      "title": "BRICS and ALEMBIZ: opportunities for Kazakhstan's business",
+      "title": "BRICS and ALEMBIZ: opportunities for international business",
       "description": "BRICS in plain words: countries, the union's history, Kazakhstan as a partner country and the role of the ALEMBIZ club. ALEMBIZ is not a BRICS body."
     },
     "anchors": {
@@ -275,7 +275,7 @@
     "hero": {
       "eyebrow": "BRICS and ALEMBIZ",
       "title": "BRICS and ALEMBIZ: from a states' agenda to business links",
-      "lead": "BRICS is a union of states. ALEMBIZ is an independent business initiative: we explain what is happening in BRICS+ and help companies in Kazakhstan and Central Asia find partners and prepare projects."
+      "lead": "BRICS is a union of states. ALEMBIZ is an independent international business initiative founded in Kazakhstan: we explain what is happening in BRICS+ and help companies from different countries find partners and prepare projects."
     },
     "what": {
       "eyebrow": "BRICS in plain words",
@@ -459,8 +459,8 @@
     "alembiz": {
       "eyebrow": "ALEMBIZ and the BRICS+ agenda",
       "title": "An honest model: business infrastructure, not a BRICS body",
-      "lead": "ALEMBIZ develops as an independent initiative. We help companies from Kazakhstan and abroad use the opportunities that cooperation among BRICS+ countries opens.",
-      "formulation": "The ALEMBIZ international business programme develops as an independent initiative and aims to build practical economic links between Kazakhstan, Central Asia and international markets.",
+      "lead": "ALEMBIZ develops as an independent initiative. We help companies from different countries use the opportunities that cooperation among BRICS+ countries opens.",
+      "formulation": "The ALEMBIZ international business programme develops as an independent initiative and aims to build practical economic links between BRICS+ countries, the Global South and other international markets.",
       "is": {
         "title": "What we do",
         "items": [
